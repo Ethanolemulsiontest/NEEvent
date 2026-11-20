@@ -1,0 +1,873 @@
+fileFormatVersion: 2
+guid: a45f664126e6ca346a4ec77fe9945c4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -677234894162071556
+    second: Pixel Art Workshop Supply Props_0
+  - first:
+      213: 86934591914014331
+    second: Pixel Art Workshop Supply Props_1
+  - first:
+      213: 3584339130580213462
+    second: Pixel Art Workshop Supply Props_2
+  - first:
+      213: 556180943449691937
+    second: Pixel Art Workshop Supply Props_3
+  - first:
+      213: 6861301414704221509
+    second: Pixel Art Workshop Supply Props_4
+  - first:
+      213: 504022447825011329
+    second: Pixel Art Workshop Supply Props_5
+  - first:
+      213: 2055503417634894834
+    second: Pixel Art Workshop Supply Props_6
+  - first:
+      213: -3274236481435336701
+    second: Pixel Art Workshop Supply Props_7
+  - first:
+      213: 6072801281760782515
+    second: Pixel Art Workshop Supply Props_8
+  - first:
+      213: 5417445618045979095
+    second: Pixel Art Workshop Supply Props_9
+  - first:
+      213: 8311024125376755285
+    second: Pixel Art Workshop Supply Props_10
+  - first:
+      213: -227804179339413347
+    second: Pixel Art Workshop Supply Props_11
+  - first:
+      213: 7445747305041010658
+    second: Pixel Art Workshop Supply Props_12
+  - first:
+      213: -406882377538538522
+    second: Pixel Art Workshop Supply Props_13
+  - first:
+      213: -6965927722867573757
+    second: Pixel Art Workshop Supply Props_14
+  - first:
+      213: -7316585060892382818
+    second: Pixel Art Workshop Supply Props_15
+  - first:
+      213: 4583473803728572634
+    second: Pixel Art Workshop Supply Props_16
+  - first:
+      213: -6514795070798669313
+    second: Pixel Art Workshop Supply Props_17
+  - first:
+      213: 1709106614147160327
+    second: Pixel Art Workshop Supply Props_18
+  - first:
+      213: -6791727266534351111
+    second: Pixel Art Workshop Supply Props_19
+  - first:
+      213: 8943531638499660555
+    second: Pixel Art Workshop Supply Props_20
+  - first:
+      213: 4736965623358587435
+    second: Pixel Art Workshop Supply Props_21
+  - first:
+      213: -1578638771125967582
+    second: Pixel Art Workshop Supply Props_22
+  - first:
+      213: -1407652048566029587
+    second: Pixel Art Workshop Supply Props_23
+  - first:
+      213: -3788923368940840952
+    second: Pixel Art Workshop Supply Props_24
+  - first:
+      213: 4401374463920566401
+    second: Pixel Art Workshop Supply Props_25
+  - first:
+      213: 8116027115456362715
+    second: Pixel Art Workshop Supply Props_26
+  - first:
+      213: 107122558994852416
+    second: Pixel Art Workshop Supply Props_27
+  - first:
+      213: 5867050958412102319
+    second: Pixel Art Workshop Supply Props_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 765
+        width: 127
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff68ffa37af996f0800000000000000
+      internalID: -677234894162071556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 483
+        height: 713
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b767abdfc8ad43100800000000000000
+      internalID: 86934591914014331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_2
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 993
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de14c8d2712eb130800000000000000
+      internalID: 3584339130580213462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_3
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1008
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127192d0f93f7b700800000000000000
+      internalID: 556180943449691937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1011
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d8450b84d383f50800000000000000
+      internalID: 6861301414704221509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_5
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 999
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182ce61feb5aef600800000000000000
+      internalID: 504022447825011329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_6
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 969
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3bab2c77d968c10800000000000000
+      internalID: 2055503417634894834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_7
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 993
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3000c6d84439f82d0800000000000000
+      internalID: -3274236481435336701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1013
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b863e6379ce64450800000000000000
+      internalID: 6072801281760782515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_9
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1013
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d980a53612ae2b40800000000000000
+      internalID: 5417445618045979095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_10
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1005
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55678c88860b65370800000000000000
+      internalID: 8311024125376755285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_11
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 0
+        width: 1150
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98ff1c4e4da6dcf0800000000000000
+      internalID: -227804179339413347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 993
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef9a4489bb945760800000000000000
+      internalID: 7445747305041010658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 249
+        width: 97
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3f27522a67a5af0800000000000000
+      internalID: -406882377538538522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_14
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 335
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cbe63a4ad045f90800000000000000
+      internalID: -6965927722867573757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 335
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99649ce6a4467a90800000000000000
+      internalID: -7316585060892382818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_16
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 331
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0dc84e325cb9f30800000000000000
+      internalID: 4583473803728572634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 299
+        width: 388
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff95494666cc695a0800000000000000
+      internalID: -6514795070798669313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 591
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709138b0967f7b710800000000000000
+      internalID: 1709106614147160327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 210
+        width: 99
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe92e20900feb1a0800000000000000
+      internalID: -6791727266534351111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_20
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 281
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b035d3ee3aecd1c70800000000000000
+      internalID: 8943531638499660555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 229
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22868d03251db140800000000000000
+      internalID: 4736965623358587435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 205
+        width: 6
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225a062d66c871ae0800000000000000
+      internalID: -1578638771125967582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_23
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 133
+        width: 63
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2fedd7be3077ce0800000000000000
+      internalID: -1407652048566029587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 173
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808da11454a0b6bc0800000000000000
+      internalID: -3788923368940840952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 5
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180f57561c2d41d30800000000000000
+      internalID: 4401374463920566401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 127
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8f63439abe1a070800000000000000
+      internalID: 8116027115456362715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_27
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 65
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aa15c56639c7100800000000000000
+      internalID: 107122558994852416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Workshop Supply Props_28
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 0
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faab44ff2c3fb6150800000000000000
+      internalID: 5867050958412102319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Workshop Supply Props_0: -677234894162071556
+      Pixel Art Workshop Supply Props_1: 86934591914014331
+      Pixel Art Workshop Supply Props_10: 8311024125376755285
+      Pixel Art Workshop Supply Props_11: -227804179339413347
+      Pixel Art Workshop Supply Props_12: 7445747305041010658
+      Pixel Art Workshop Supply Props_13: -406882377538538522
+      Pixel Art Workshop Supply Props_14: -6965927722867573757
+      Pixel Art Workshop Supply Props_15: -7316585060892382818
+      Pixel Art Workshop Supply Props_16: 4583473803728572634
+      Pixel Art Workshop Supply Props_17: -6514795070798669313
+      Pixel Art Workshop Supply Props_18: 1709106614147160327
+      Pixel Art Workshop Supply Props_19: -6791727266534351111
+      Pixel Art Workshop Supply Props_2: 3584339130580213462
+      Pixel Art Workshop Supply Props_20: 8943531638499660555
+      Pixel Art Workshop Supply Props_21: 4736965623358587435
+      Pixel Art Workshop Supply Props_22: -1578638771125967582
+      Pixel Art Workshop Supply Props_23: -1407652048566029587
+      Pixel Art Workshop Supply Props_24: -3788923368940840952
+      Pixel Art Workshop Supply Props_25: 4401374463920566401
+      Pixel Art Workshop Supply Props_26: 8116027115456362715
+      Pixel Art Workshop Supply Props_27: 107122558994852416
+      Pixel Art Workshop Supply Props_28: 5867050958412102319
+      Pixel Art Workshop Supply Props_3: 556180943449691937
+      Pixel Art Workshop Supply Props_4: 6861301414704221509
+      Pixel Art Workshop Supply Props_5: 504022447825011329
+      Pixel Art Workshop Supply Props_6: 2055503417634894834
+      Pixel Art Workshop Supply Props_7: -3274236481435336701
+      Pixel Art Workshop Supply Props_8: 6072801281760782515
+      Pixel Art Workshop Supply Props_9: 5417445618045979095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

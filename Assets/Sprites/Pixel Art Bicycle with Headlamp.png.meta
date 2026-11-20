@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 8e89bc5393f71cd43b60f1bcfc85b360
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4200616576272759241
+    second: Pixel Art Bicycle with Headlamp_0
+  - first:
+      213: -3640637783239503864
+    second: Pixel Art Bicycle with Headlamp_1
+  - first:
+      213: -4909857805452468337
+    second: Pixel Art Bicycle with Headlamp_2
+  - first:
+      213: -8581992864920965064
+    second: Pixel Art Bicycle with Headlamp_3
+  - first:
+      213: 4624346283219866367
+    second: Pixel Art Bicycle with Headlamp_4
+  - first:
+      213: 902460047697280522
+    second: Pixel Art Bicycle with Headlamp_5
+  - first:
+      213: -2232125734915200090
+    second: Pixel Art Bicycle with Headlamp_6
+  - first:
+      213: -89852529854239793
+    second: Pixel Art Bicycle with Headlamp_7
+  - first:
+      213: 4420770740220550306
+    second: Pixel Art Bicycle with Headlamp_8
+  - first:
+      213: -6341494944288544525
+    second: Pixel Art Bicycle with Headlamp_9
+  - first:
+      213: -2709040488549686958
+    second: Pixel Art Bicycle with Headlamp_10
+  - first:
+      213: -3083241368191513224
+    second: Pixel Art Bicycle with Headlamp_11
+  - first:
+      213: 7667745013900859594
+    second: Pixel Art Bicycle with Headlamp_12
+  - first:
+      213: 5889370515048230965
+    second: Pixel Art Bicycle with Headlamp_13
+  - first:
+      213: 6621747861434290051
+    second: Pixel Art Bicycle with Headlamp_14
+  - first:
+      213: -6748785633521350825
+    second: Pixel Art Bicycle with Headlamp_15
+  - first:
+      213: -1640801319260629629
+    second: Pixel Art Bicycle with Headlamp_16
+  - first:
+      213: 1397187018524901018
+    second: Pixel Art Bicycle with Headlamp_17
+  - first:
+      213: 1599782154812125456
+    second: Pixel Art Bicycle with Headlamp_18
+  - first:
+      213: 3764154205110531396
+    second: Pixel Art Bicycle with Headlamp_19
+  - first:
+      213: 1245395472021826409
+    second: Pixel Art Bicycle with Headlamp_20
+  - first:
+      213: -2893658689792483191
+    second: Pixel Art Bicycle with Headlamp_21
+  - first:
+      213: 8493987528558237078
+    second: Pixel Art Bicycle with Headlamp_22
+  - first:
+      213: -9065160750191302982
+    second: Pixel Art Bicycle with Headlamp_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_0
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 992
+        width: 164
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73605adca7964b5c0800000000000000
+      internalID: -4200616576272759241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_1
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 991
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800d42e993bd97dc0800000000000000
+      internalID: -3640637783239503864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 13
+        width: 1481
+        height: 941
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f9358e65eacdbb0800000000000000
+      internalID: -4909857805452468337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 861
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830f27d65f2a6e880800000000000000
+      internalID: -8581992864920965064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_4
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 854
+        width: 29
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2d7b9917afc2040800000000000000
+      internalID: 4624346283219866367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_5
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 513
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e7af6c1ae268c00800000000000000
+      internalID: 902460047697280522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_6
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 494
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab2f5c6875e501e0800000000000000
+      internalID: -2232125734915200090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_7
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 500
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb2ed3a997c0cef0800000000000000
+      internalID: -89852529854239793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 381
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac5944e09bb95d30800000000000000
+      internalID: 4420770740220550306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8eeb462fb7ef7a0800000000000000
+      internalID: -6341494944288544525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 277
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25168dd570e876ad0800000000000000
+      internalID: -2709040488549686958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_11
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 229
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dc724bf402635d0800000000000000
+      internalID: -3083241368191513224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_12
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 197
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac855d5f67d496a60800000000000000
+      internalID: 7667745013900859594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_13
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 179
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530fb1cb74f3bb150800000000000000
+      internalID: 5889370515048230965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 177
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f4ef0b89c25eb50800000000000000
+      internalID: 6621747861434290051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_15
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 159
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75743b0193f7752a0800000000000000
+      internalID: -6748785633521350825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_16
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 153
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3855a7ab4e3ba39e0800000000000000
+      internalID: -1640801319260629629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_17
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 55
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eb6f3d03ec36310800000000000000
+      internalID: 1397187018524901018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_18
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 45
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011f59fc461933610800000000000000
+      internalID: 1599782154812125456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_19
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445f7636e46fc3430800000000000000
+      internalID: 3764154205110531396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_20
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 57
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96badba5598884110800000000000000
+      internalID: 1245395472021826409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_21
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 47
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98062bdb0c8a7d7d0800000000000000
+      internalID: -2893658689792483191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_22
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 61
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695df4677a4b0e570800000000000000
+      internalID: 8493987528558237078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Bicycle with Headlamp_23
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 17
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6a805b354123280800000000000000
+      internalID: -9065160750191302982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Bicycle with Headlamp_0: -4200616576272759241
+      Pixel Art Bicycle with Headlamp_1: -3640637783239503864
+      Pixel Art Bicycle with Headlamp_10: -2709040488549686958
+      Pixel Art Bicycle with Headlamp_11: -3083241368191513224
+      Pixel Art Bicycle with Headlamp_12: 7667745013900859594
+      Pixel Art Bicycle with Headlamp_13: 5889370515048230965
+      Pixel Art Bicycle with Headlamp_14: 6621747861434290051
+      Pixel Art Bicycle with Headlamp_15: -6748785633521350825
+      Pixel Art Bicycle with Headlamp_16: -1640801319260629629
+      Pixel Art Bicycle with Headlamp_17: 1397187018524901018
+      Pixel Art Bicycle with Headlamp_18: 1599782154812125456
+      Pixel Art Bicycle with Headlamp_19: 3764154205110531396
+      Pixel Art Bicycle with Headlamp_2: -4909857805452468337
+      Pixel Art Bicycle with Headlamp_20: 1245395472021826409
+      Pixel Art Bicycle with Headlamp_21: -2893658689792483191
+      Pixel Art Bicycle with Headlamp_22: 8493987528558237078
+      Pixel Art Bicycle with Headlamp_23: -9065160750191302982
+      Pixel Art Bicycle with Headlamp_3: -8581992864920965064
+      Pixel Art Bicycle with Headlamp_4: 4624346283219866367
+      Pixel Art Bicycle with Headlamp_5: 902460047697280522
+      Pixel Art Bicycle with Headlamp_6: -2232125734915200090
+      Pixel Art Bicycle with Headlamp_7: -89852529854239793
+      Pixel Art Bicycle with Headlamp_8: 4420770740220550306
+      Pixel Art Bicycle with Headlamp_9: -6341494944288544525
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

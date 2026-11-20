@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: b50d6db697ec0184283356786fd0b38c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8930374699788588226
+    second: Pixel Art Crates and Cargo Props_0
+  - first:
+      213: -6681343894994019241
+    second: Pixel Art Crates and Cargo Props_1
+  - first:
+      213: -6177588349080154478
+    second: Pixel Art Crates and Cargo Props_2
+  - first:
+      213: -7412472948463903779
+    second: Pixel Art Crates and Cargo Props_3
+  - first:
+      213: -5660956740856875898
+    second: Pixel Art Crates and Cargo Props_4
+  - first:
+      213: 2428929447381727208
+    second: Pixel Art Crates and Cargo Props_5
+  - first:
+      213: -9206147020404849771
+    second: Pixel Art Crates and Cargo Props_6
+  - first:
+      213: -5032724980040885056
+    second: Pixel Art Crates and Cargo Props_7
+  - first:
+      213: -6944026851601282497
+    second: Pixel Art Crates and Cargo Props_8
+  - first:
+      213: -5321821542877005703
+    second: Pixel Art Crates and Cargo Props_9
+  - first:
+      213: -6779688228768536696
+    second: Pixel Art Crates and Cargo Props_10
+  - first:
+      213: -7239376798074480735
+    second: Pixel Art Crates and Cargo Props_11
+  - first:
+      213: -422745619841899578
+    second: Pixel Art Crates and Cargo Props_12
+  - first:
+      213: -7122694494936556485
+    second: Pixel Art Crates and Cargo Props_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 462
+        width: 357
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b27f3968fe01480800000000000000
+      internalID: -8930374699788588226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 459
+        width: 323
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c18a470291743a0800000000000000
+      internalID: -6681343894994019241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_2
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 805
+        width: 183
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e4c74702cc44aa0800000000000000
+      internalID: -6177588349080154478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_3
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 465
+        width: 311
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbdd97502b912990800000000000000
+      internalID: -7412472948463903779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_4
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 813
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6847f5456dd3071b0800000000000000
+      internalID: -5660956740856875898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_5
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 462
+        width: 346
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e77caf967a45b120800000000000000
+      internalID: 2428929447381727208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 636
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5938fbaaf023d3080800000000000000
+      internalID: -9206147020404849771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_7
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 463
+        width: 321
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc9d609b4b282ab0800000000000000
+      internalID: -5032724980040885056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 61
+        width: 338
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a08879e5cd1af90800000000000000
+      internalID: -6944026851601282497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 66
+        width: 273
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9787bc2c0871526b0800000000000000
+      internalID: -5321821542877005703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 15
+        width: 347
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887aa5ce975b9e1a0800000000000000
+      internalID: -6779688228768536696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_11
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 63
+        width: 340
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7d0937821988b90800000000000000
+      internalID: -7239376798074480735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_12
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 273
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3a8fa391b122af0800000000000000
+      internalID: -422745619841899578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Crates and Cargo Props_13
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 63
+        width: 333
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c1da1381b172d90800000000000000
+      internalID: -7122694494936556485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Crates and Cargo Props_0: -8930374699788588226
+      Pixel Art Crates and Cargo Props_1: -6681343894994019241
+      Pixel Art Crates and Cargo Props_10: -6779688228768536696
+      Pixel Art Crates and Cargo Props_11: -7239376798074480735
+      Pixel Art Crates and Cargo Props_12: -422745619841899578
+      Pixel Art Crates and Cargo Props_13: -7122694494936556485
+      Pixel Art Crates and Cargo Props_2: -6177588349080154478
+      Pixel Art Crates and Cargo Props_3: -7412472948463903779
+      Pixel Art Crates and Cargo Props_4: -5660956740856875898
+      Pixel Art Crates and Cargo Props_5: 2428929447381727208
+      Pixel Art Crates and Cargo Props_6: -9206147020404849771
+      Pixel Art Crates and Cargo Props_7: -5032724980040885056
+      Pixel Art Crates and Cargo Props_8: -6944026851601282497
+      Pixel Art Crates and Cargo Props_9: -5321821542877005703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: 7186f65b7a02a324294b24e5f5ca06d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5835652039921905374
+    second: Pixel Farm Props Sprite Sheet_0
+  - first:
+      213: -5080847104432814905
+    second: Pixel Farm Props Sprite Sheet_1
+  - first:
+      213: -7268764226853556563
+    second: Pixel Farm Props Sprite Sheet_2
+  - first:
+      213: 9112530634448700377
+    second: Pixel Farm Props Sprite Sheet_3
+  - first:
+      213: 3773127106582331365
+    second: Pixel Farm Props Sprite Sheet_4
+  - first:
+      213: -6900624185380467937
+    second: Pixel Farm Props Sprite Sheet_5
+  - first:
+      213: 3582058188839957039
+    second: Pixel Farm Props Sprite Sheet_6
+  - first:
+      213: -8166232046758113134
+    second: Pixel Farm Props Sprite Sheet_7
+  - first:
+      213: -5480080329517859301
+    second: Pixel Farm Props Sprite Sheet_8
+  - first:
+      213: -5048167987754093701
+    second: Pixel Farm Props Sprite Sheet_9
+  - first:
+      213: -4961040556860542302
+    second: Pixel Farm Props Sprite Sheet_10
+  - first:
+      213: 5579624105339072441
+    second: Pixel Farm Props Sprite Sheet_11
+  - first:
+      213: 756108295026572
+    second: Pixel Farm Props Sprite Sheet_12
+  - first:
+      213: 2039504856191738382
+    second: Pixel Farm Props Sprite Sheet_13
+  - first:
+      213: 8274751331800833563
+    second: Pixel Farm Props Sprite Sheet_14
+  - first:
+      213: -6717339250951362733
+    second: Pixel Farm Props Sprite Sheet_15
+  - first:
+      213: -5634188988839516653
+    second: Pixel Farm Props Sprite Sheet_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 653
+        width: 372
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede24589c966cf050800000000000000
+      internalID: 5835652039921905374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 647
+        width: 319
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4c53e5a743d79b0800000000000000
+      internalID: -5080847104432814905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 631
+        width: 345
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daea35e7279202b90800000000000000
+      internalID: -7268764226853556563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 903
+        width: 211
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d30e2fe456367e70800000000000000
+      internalID: 9112530634448700377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 673
+        width: 235
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efbc30dc17dc5430800000000000000
+      internalID: 3773127106582331365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 655
+        width: 224
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b8ded4dde0c30a0800000000000000
+      internalID: -6900624185380467937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 417
+        width: 484
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22b596b1f606b130800000000000000
+      internalID: 3582058188839957039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 417
+        width: 537
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29052935837bbae80800000000000000
+      internalID: -8166232046758113134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 427
+        width: 476
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e7b7a99f7d2f3b0800000000000000
+      internalID: -5480080329517859301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 178
+        width: 423
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b733b6326fd41f9b0800000000000000
+      internalID: -5048167987754093701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 173
+        width: 211
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a27504f5e7d62bb0800000000000000
+      internalID: -4961040556860542302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 161
+        width: 831
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf21facf8ece6d40800000000000000
+      internalID: 5579624105339072441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 159
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87365e2dafa20000800000000000000
+      internalID: 756108295026572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 15
+        width: 838
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e022ef66cd6cd4c10800000000000000
+      internalID: 2039504856191738382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 27
+        width: 204
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1edda8ae72d5d270800000000000000
+      internalID: 8274751331800833563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 19
+        width: 147
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357614f8a8737c2a0800000000000000
+      internalID: -6717339250951362733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Farm Props Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 25
+        width: 266
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316adc247f65fc1b0800000000000000
+      internalID: -5634188988839516653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Farm Props Sprite Sheet_0: 5835652039921905374
+      Pixel Farm Props Sprite Sheet_1: -5080847104432814905
+      Pixel Farm Props Sprite Sheet_10: -4961040556860542302
+      Pixel Farm Props Sprite Sheet_11: 5579624105339072441
+      Pixel Farm Props Sprite Sheet_12: 756108295026572
+      Pixel Farm Props Sprite Sheet_13: 2039504856191738382
+      Pixel Farm Props Sprite Sheet_14: 8274751331800833563
+      Pixel Farm Props Sprite Sheet_15: -6717339250951362733
+      Pixel Farm Props Sprite Sheet_16: -5634188988839516653
+      Pixel Farm Props Sprite Sheet_2: -7268764226853556563
+      Pixel Farm Props Sprite Sheet_3: 9112530634448700377
+      Pixel Farm Props Sprite Sheet_4: 3773127106582331365
+      Pixel Farm Props Sprite Sheet_5: -6900624185380467937
+      Pixel Farm Props Sprite Sheet_6: 3582058188839957039
+      Pixel Farm Props Sprite Sheet_7: -8166232046758113134
+      Pixel Farm Props Sprite Sheet_8: -5480080329517859301
+      Pixel Farm Props Sprite Sheet_9: -5048167987754093701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
