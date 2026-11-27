@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: c830ac9fa0f2be14cb6fe347725ecea5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4507348352595278272
+    second: Four Pixel-Art Trees Spritesheet-1_0
+  - first:
+      213: 6265773232920595472
+    second: Four Pixel-Art Trees Spritesheet-1_1
+  - first:
+      213: 2223417753664710207
+    second: Four Pixel-Art Trees Spritesheet-1_2
+  - first:
+      213: -2785898229374768654
+    second: Four Pixel-Art Trees Spritesheet-1_3
+  - first:
+      213: -1741900983111163594
+    second: Four Pixel-Art Trees Spritesheet-1_4
+  - first:
+      213: -2118889470683729395
+    second: Four Pixel-Art Trees Spritesheet-1_5
+  - first:
+      213: 3142396402299306930
+    second: Four Pixel-Art Trees Spritesheet-1_6
+  - first:
+      213: 7890054761159894512
+    second: Four Pixel-Art Trees Spritesheet-1_7
+  - first:
+      213: 1325617976408438285
+    second: Four Pixel-Art Trees Spritesheet-1_8
+  - first:
+      213: -3266257297341179864
+    second: Four Pixel-Art Trees Spritesheet-1_9
+  - first:
+      213: 5360289041338296674
+    second: Four Pixel-Art Trees Spritesheet-1_10
+  - first:
+      213: -1808288796553810399
+    second: Four Pixel-Art Trees Spritesheet-1_11
+  - first:
+      213: -8067422881425206186
+    second: Four Pixel-Art Trees Spritesheet-1_12
+  - first:
+      213: -976796072531923554
+    second: Four Pixel-Art Trees Spritesheet-1_13
+  - first:
+      213: -3969249969094144235
+    second: Four Pixel-Art Trees Spritesheet-1_14
+  - first:
+      213: -3865163862077133358
+    second: Four Pixel-Art Trees Spritesheet-1_15
+  - first:
+      213: -3496202303074449326
+    second: Four Pixel-Art Trees Spritesheet-1_16
+  - first:
+      213: -2163683533964936310
+    second: Four Pixel-Art Trees Spritesheet-1_17
+  - first:
+      213: 3763439733389451314
+    second: Four Pixel-Art Trees Spritesheet-1_18
+  - first:
+      213: 4343761460118670404
+    second: Four Pixel-Art Trees Spritesheet-1_19
+  - first:
+      213: -1346823665561379453
+    second: Four Pixel-Art Trees Spritesheet-1_20
+  - first:
+      213: -3319917626696833854
+    second: Four Pixel-Art Trees Spritesheet-1_21
+  - first:
+      213: 797827924814101301
+    second: Four Pixel-Art Trees Spritesheet-1_22
+  - first:
+      213: 3010713789610778411
+    second: Four Pixel-Art Trees Spritesheet-1_23
+  - first:
+      213: 3073869306014828056
+    second: Four Pixel-Art Trees Spritesheet-1_24
+  - first:
+      213: 1508825254327940278
+    second: Four Pixel-Art Trees Spritesheet-1_25
+  - first:
+      213: -8677918298624177978
+    second: Four Pixel-Art Trees Spritesheet-1_26
+  - first:
+      213: -8640984041868730154
+    second: Four Pixel-Art Trees Spritesheet-1_27
+  - first:
+      213: 4868154657352440889
+    second: Four Pixel-Art Trees Spritesheet-1_28
+  - first:
+      213: 7170900586371350615
+    second: Four Pixel-Art Trees Spritesheet-1_29
+  - first:
+      213: -3431718144511652059
+    second: Four Pixel-Art Trees Spritesheet-1_30
+  - first:
+      213: -136861527334838695
+    second: Four Pixel-Art Trees Spritesheet-1_31
+  - first:
+      213: -6279913060467261151
+    second: Four Pixel-Art Trees Spritesheet-1_32
+  - first:
+      213: -6025459326156322423
+    second: Four Pixel-Art Trees Spritesheet-1_33
+  - first:
+      213: -1080217392264113851
+    second: Four Pixel-Art Trees Spritesheet-1_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 484
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046cd94ed8ea271c0800000000000000
+      internalID: -4507348352595278272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_1
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 636
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c026fce8f74f650800000000000000
+      internalID: 6265773232920595472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_2
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 0
+        width: 500
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f366b72baaa2bde10800000000000000
+      internalID: 2223417753664710207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_3
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 699
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f92ab912508659d0800000000000000
+      internalID: -2785898229374768654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_4
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 612
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63161cbe84683d7e0800000000000000
+      internalID: -1741900983111163594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_5
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 23
+        width: 522
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02b495b0413892e0800000000000000
+      internalID: -2118889470683729395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_6
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 673
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b30486f0e80c9b20800000000000000
+      internalID: 3142396402299306930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_7
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 684
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5a051800b1f7d60800000000000000
+      internalID: 7890054761159894512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_8
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 680
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0672bfa68a856210800000000000000
+      internalID: 1325617976408438285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 659
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82893fe1b4ceba2d0800000000000000
+      internalID: -3266257297341179864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_10
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 610
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269636aab72936a40800000000000000
+      internalID: 5360289041338296674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_11
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 657
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e67169beaa7e6e0800000000000000
+      internalID: -1808288796553810399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 601
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654dac3e1a1ca0090800000000000000
+      internalID: -8067422881425206186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_13
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 600
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9decb6b529b172f0800000000000000
+      internalID: -976796072531923554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_14
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 588
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fc96fde246ae8c0800000000000000
+      internalID: -3969249969094144235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_15
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 566
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd273a22fd2c5ac0800000000000000
+      internalID: -3865163862077133358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_16
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 550
+        width: 9
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258485e678efa7fc0800000000000000
+      internalID: -3496202303074449326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_17
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 552
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b78af1a4d09f1e0800000000000000
+      internalID: -2163683533964936310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_18
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 528
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230e44a7f7c6a3430800000000000000
+      internalID: 3763439733389451314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_19
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 546
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cc763a804284c30800000000000000
+      internalID: 4343761460118670404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_20
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 453
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ddf1f030f1f4de0800000000000000
+      internalID: -1346823665561379453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_21
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 546
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c46d2912884de1d0800000000000000
+      internalID: -3319917626696833854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_22
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 500
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b7e624544721b00800000000000000
+      internalID: 797827924814101301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_23
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 512
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fde1e7d3438c920800000000000000
+      internalID: 3010713789610778411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_24
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 435
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8168df609d398aa20800000000000000
+      internalID: 3073869306014828056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_25
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 335
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4fa50239c60f410800000000000000
+      internalID: 1508825254327940278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_26
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 332
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8c4a4f847d19780800000000000000
+      internalID: -8677918298624177978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_27
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 321
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0689abbce051880800000000000000
+      internalID: -8640984041868730154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_28
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 264
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cd7274ed82f8340800000000000000
+      internalID: 4868154657352440889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_29
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 268
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7500e4a1718248360800000000000000
+      internalID: 7170900586371350615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_30
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 224
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fce1397861060d0800000000000000
+      internalID: -3431718144511652059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_31
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 198
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e1acf7a25c91ef0800000000000000
+      internalID: -136861527334838695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_32
+      rect:
+        serializedVersion: 2
+        x: 2164
+        y: 159
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121438a085449d8a0800000000000000
+      internalID: -6279913060467261151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_33
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98943e7caa4416ca0800000000000000
+      internalID: -6025459326156322423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel-Art Trees Spritesheet-1_34
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54116e5410c4201f0800000000000000
+      internalID: -1080217392264113851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Four Pixel-Art Trees Spritesheet-1_0: -4507348352595278272
+      Four Pixel-Art Trees Spritesheet-1_1: 6265773232920595472
+      Four Pixel-Art Trees Spritesheet-1_10: 5360289041338296674
+      Four Pixel-Art Trees Spritesheet-1_11: -1808288796553810399
+      Four Pixel-Art Trees Spritesheet-1_12: -8067422881425206186
+      Four Pixel-Art Trees Spritesheet-1_13: -976796072531923554
+      Four Pixel-Art Trees Spritesheet-1_14: -3969249969094144235
+      Four Pixel-Art Trees Spritesheet-1_15: -3865163862077133358
+      Four Pixel-Art Trees Spritesheet-1_16: -3496202303074449326
+      Four Pixel-Art Trees Spritesheet-1_17: -2163683533964936310
+      Four Pixel-Art Trees Spritesheet-1_18: 3763439733389451314
+      Four Pixel-Art Trees Spritesheet-1_19: 4343761460118670404
+      Four Pixel-Art Trees Spritesheet-1_2: 2223417753664710207
+      Four Pixel-Art Trees Spritesheet-1_20: -1346823665561379453
+      Four Pixel-Art Trees Spritesheet-1_21: -3319917626696833854
+      Four Pixel-Art Trees Spritesheet-1_22: 797827924814101301
+      Four Pixel-Art Trees Spritesheet-1_23: 3010713789610778411
+      Four Pixel-Art Trees Spritesheet-1_24: 3073869306014828056
+      Four Pixel-Art Trees Spritesheet-1_25: 1508825254327940278
+      Four Pixel-Art Trees Spritesheet-1_26: -8677918298624177978
+      Four Pixel-Art Trees Spritesheet-1_27: -8640984041868730154
+      Four Pixel-Art Trees Spritesheet-1_28: 4868154657352440889
+      Four Pixel-Art Trees Spritesheet-1_29: 7170900586371350615
+      Four Pixel-Art Trees Spritesheet-1_3: -2785898229374768654
+      Four Pixel-Art Trees Spritesheet-1_30: -3431718144511652059
+      Four Pixel-Art Trees Spritesheet-1_31: -136861527334838695
+      Four Pixel-Art Trees Spritesheet-1_32: -6279913060467261151
+      Four Pixel-Art Trees Spritesheet-1_33: -6025459326156322423
+      Four Pixel-Art Trees Spritesheet-1_34: -1080217392264113851
+      Four Pixel-Art Trees Spritesheet-1_4: -1741900983111163594
+      Four Pixel-Art Trees Spritesheet-1_5: -2118889470683729395
+      Four Pixel-Art Trees Spritesheet-1_6: 3142396402299306930
+      Four Pixel-Art Trees Spritesheet-1_7: 7890054761159894512
+      Four Pixel-Art Trees Spritesheet-1_8: 1325617976408438285
+      Four Pixel-Art Trees Spritesheet-1_9: -3266257297341179864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
