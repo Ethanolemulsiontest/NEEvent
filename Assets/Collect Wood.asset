@@ -19,5 +19,5 @@ MonoBehaviour:
   - objectiveID: 2
     description: Collect Wood for the Villager
     type: 0
-    requiredAmount: 1
+    requiredAmount: 3
     currentAmount: 0

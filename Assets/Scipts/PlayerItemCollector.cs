@@ -16,6 +16,7 @@ public class PlayerItemCollector : MonoBehaviour
             if(item != null)
             {
                 //Add Item into inventory
+                Debug.Log("Collecting item: " + item.name);
                 bool itemAdded = inventoryController.AddItem(collision.gameObject);
 
                 if(itemAdded)
