@@ -13,9 +13,12 @@ public class InteractionDetector : MonoBehaviour
 
     public void OnInteract(InputAction.CallbackContext context)
     {
-        if(context.performed)
+        if (context.performed)
         {
-            interactableInrange?.Interact();
+            if (interactableInrange == null) return;
+
+            interactableInrange.Interact();
+
             if (!interactableInrange.CanInteract())
             {
                 interactionIcon.SetActive(false);

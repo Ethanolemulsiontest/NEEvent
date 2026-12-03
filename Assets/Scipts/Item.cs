@@ -51,12 +51,27 @@ public class Item : MonoBehaviour
     {
         Debug.Log("Using Item:" + Name);
     }
-    public virtual void PickUp()
+    public virtual void ShowPopUp()
     {
         Sprite itemIcon = GetComponent<Image>().sprite;
         if(ItemPickupUIController.Instance != null)
         {
             ItemPickupUIController.Instance.ShowItemPickup(Name, itemIcon);
         }    
+    }
+    public bool IsBeingCollected { get; private set; }
+
+    public bool TryStartCollection()
+    {
+        if (IsBeingCollected)
+            return false;
+
+        IsBeingCollected = true;
+        return true;
+    }
+
+    public void ResetCollection()
+    {
+        IsBeingCollected = false;
     }
 }

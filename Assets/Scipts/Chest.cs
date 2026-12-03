@@ -32,15 +32,21 @@ public class Chest : MonoBehaviour, IInteractable
         //DropItem
         if(itemPreFab)
         {
-         
-            GameObject droppedItem = Instantiate(itemPreFab, transform.position + Vector3.down, Quaternion.identity);
+            GameObject droppedItem = Instantiate( itemPreFab,  transform.position + Vector3.down,  Quaternion.identity);
+
+            BounceEffect bounce = droppedItem.GetComponent<BounceEffect>();
+
+            if (bounce != null)
+            {
+                bounce.StartBounce();
+            }
         }
     }
     
     public void SetOpened(bool opened)
     {
         IsOpened = opened;
-        if (IsOpened = opened)
+        if (IsOpened)
         {
             GetComponent<SpriteRenderer>().sprite = openedSprite;
         }    

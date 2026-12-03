@@ -102,6 +102,7 @@ public class ItemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
 
             }
         }
+        InventoryController.Instance.RebuildItemCounts();
     }
     bool IsWithinInventory(Vector2 mousePosition)
     {

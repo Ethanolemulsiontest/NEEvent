@@ -10,7 +10,7 @@ public class NPC : MonoBehaviour, IInteractable
     private int dialogueIndex;
     private bool isTyping, isDialogueActive;
 
-    private enum QuestState { NotStarted, InProgress, Completed}
+    private enum QuestState { NotStarted, InProgress, Completed }
     private QuestState questState = QuestState.NotStarted;
 
     private void Start()
@@ -36,11 +36,11 @@ public class NPC : MonoBehaviour, IInteractable
             StartDialogue();
         }
     }
-        
+
     void StartDialogue()
     {
         SyncQuestState();
-        if(questState == QuestState.NotStarted)
+        if (questState == QuestState.NotStarted)
         {
             dialogueIndex = 0;
         }
@@ -52,7 +52,7 @@ public class NPC : MonoBehaviour, IInteractable
         {
             dialogueIndex = dialogueData.questCompletedIndex;
         }
-            isDialogueActive = true;
+        isDialogueActive = true;
 
         dialogueUI.SetNPCInfo(dialogueData.npcName, dialogueData.npcPortrait);
         dialogueUI.ShowDialogueUI(true);
@@ -60,11 +60,21 @@ public class NPC : MonoBehaviour, IInteractable
 
         DisplayCurrentLine();
     }
-    private void SyncQuestState()
+private void SyncQuestState()
     {
         if (dialogueData.quest == null) return;
+
         string questID = dialogueData.quest.questID;
-        if (QuestController.Instance.IsQuestActive(questID))
+
+        if (QuestController.Instance.IsQuestHandedIn(questID))
+        {
+            questState = QuestState.Completed;
+        }
+        else if (QuestController.Instance.IsQuestCompleted(questID))
+        {
+            questState = QuestState.Completed;
+        }
+        else if (QuestController.Instance.IsQuestActive(questID))
         {
             questState = QuestState.InProgress;
         }
@@ -154,9 +164,21 @@ public class NPC : MonoBehaviour, IInteractable
     }
     public void EndDialogue()
     {
+        if (questState == QuestState.Completed && !QuestController.Instance.IsQuestHandedIn(dialogueData.quest.questID))
+        {
+            HandleQuestCompletion(dialogueData.quest);
+        }
+
+
         StopAllCoroutines();
         isDialogueActive = false;
         dialogueUI.SetDialogueText("");
         dialogueUI.ShowDialogueUI(false);
+    }
+    
+    void HandleQuestCompletion(Quest quest)
+    {
+        RewardsController.Instance.GiveQuestReward(quest);
+        QuestController.Instance.HandInQuest(quest.questID);
     }
  } 

@@ -11,6 +11,7 @@ public class InventoryController : MonoBehaviour
     public GameObject slotPrefab;
     public int slotCount;
     public GameObject[] itemPrefabs;
+    public GameObject hotbarPanel;
 
     public static InventoryController Instance { get; private set; }
     Dictionary<int, int> itemsCountCache = new();
@@ -44,19 +45,31 @@ public class InventoryController : MonoBehaviour
     {
         itemsCountCache.Clear();
 
-        foreach(Transform slotTransform in inventoryPanel.transform)
+        CountItemsInPanel(inventoryPanel);
+        CountItemsInPanel(hotbarPanel);
+
+        OnInventoryChanged?.Invoke();
+    }
+
+    private void CountItemsInPanel(GameObject panel)
+    {
+        if (panel == null) return;
+
+        foreach (Transform slotTransform in panel.transform)
         {
             Slot slot = slotTransform.GetComponent<Slot>();
-            if(slot.currentItem != null)
+
+            if (slot == null || slot.currentItem == null)
+                continue;
+
+            Item item = slot.currentItem.GetComponent<Item>();
+
+            if (item != null)
             {
-                Item item = slot.currentItem.GetComponent<Item>();
-                if(item != null)
-                {
-                    itemsCountCache[item.ID] = itemsCountCache.GetValueOrDefault(item.ID, 0) + item.quantity;
-                }
+                itemsCountCache[item.ID] =
+                    itemsCountCache.GetValueOrDefault(item.ID, 0) + item.quantity;
             }
         }
-        OnInventoryChanged?.Invoke();
     }
 
     public Dictionary<int, int> GetItemCounts() => itemsCountCache;
@@ -149,5 +162,44 @@ public class InventoryController : MonoBehaviour
             }
         }
         RebuildItemCounts();
+    }
+
+    public void RemoveItemsFromInventory(int itemID, int amountToRemove)
+    {
+        RemoveItemsFromPanel(inventoryPanel, itemID, ref amountToRemove);
+        RemoveItemsFromPanel(hotbarPanel, itemID, ref amountToRemove);
+
+        RebuildItemCounts();
+    }
+
+    private void RemoveItemsFromPanel(GameObject panel, int itemID, ref int amountToRemove)
+    {
+        if (panel == null) return;
+
+        foreach (Transform slotTransform in panel.transform)
+        {
+            if (amountToRemove <= 0) break;
+
+            Slot slot = slotTransform.GetComponent<Slot>();
+
+            if (slot == null || slot.currentItem == null)
+                continue;
+
+            Item item = slot.currentItem.GetComponent<Item>();
+
+            if (item != null && item.ID == itemID)
+            {
+                int removed = Mathf.Min(amountToRemove, item.quantity);
+
+                item.RemoveFromStack(removed);
+                amountToRemove -= removed;
+
+                if (item.quantity <= 0)
+                {
+                    Destroy(slot.currentItem);
+                    slot.currentItem = null;
+                }
+            }
+        }
     }
 }

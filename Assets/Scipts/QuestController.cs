@@ -1,11 +1,14 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
+using UnityEditor.SceneManagement;
 public class QuestController : MonoBehaviour
 {
     public static QuestController Instance { get; private set; }
     public List<QuestProgress> activateQuests = new();
     private QuestUI questUI;
+
+    public List<string> handinQuestID = new();
     private void Awake()
     {
         if (Instance == null) Instance = this;
@@ -27,22 +30,95 @@ public class QuestController : MonoBehaviour
     public void CheckInventoryForQuests()
     {
         Dictionary<int, int> itemCounts = InventoryController.Instance.GetItemCounts();
-        foreach(QuestProgress quest in activateQuests)
+        foreach (QuestProgress quest in activateQuests)
         {
-            foreach(QuestObjective questObjective in quest.objectives)
+            foreach (QuestObjective questObjective in quest.objectives)
             {
                 if (questObjective.type != ObjectiveType.CollectItem) continue;
                 if (!int.TryParse(questObjective.objectiveID, out int itemID)) continue;
 
                 int newAmount = itemCounts.TryGetValue(itemID, out int count) ? Mathf.Min(count, questObjective.requiredAmount) : 0;
 
-                if(questObjective.currentAmount != newAmount)
+                if (questObjective.currentAmount != newAmount)
                 {
                     questObjective.currentAmount = newAmount;
                 }
-            }    
+            }
         }
         questUI.UpdateQuestUI();
+    }
+
+    public bool IsQuestCompleted(string questID)
+    {
+        QuestProgress quest = activateQuests.Find(q => q.QuestID == questID);
+        return quest != null && quest.objectives.TrueForAll(o => o.IsCompleted);
+    }
+
+    //public void HandInQuest(string questID)
+    //{
+    //    //Try remove required items
+    //    if(!RemoveRequiredItemsFromInventory(questID))
+    //    {
+    //        return;
+    //    }
+    //    //Remove quest from quest log
+    //    QuestProgress quest = activateQuests.Find(q => q.QuestID == questID);
+    //    if(quest != null)
+    //    {
+    //        handinQuestID.Add(questID);
+    //        activateQuests.Remove(quest);
+    //        questUI.UpdateQuestUI();
+    //    }
+    //}
+    public void HandInQuest(string questID)
+    {
+        if (!RemoveRequiredItemsFromInventory(questID))
+        {
+            return;
+        }
+        QuestProgress quest = activateQuests.Find(q => q.QuestID == questID);
+
+        if (quest != null)
+        {
+            handinQuestID.Add(questID);
+            activateQuests.Remove(quest);
+            questUI.UpdateQuestUI();
+        }
+    }
+
+    public bool IsQuestHandedIn(string questID)
+    {
+        return handinQuestID.Contains(questID);
+    }
+    public bool RemoveRequiredItemsFromInventory(string questID)
+    {
+        QuestProgress quest = activateQuests.Find(q => q.QuestID == questID);
+        if (quest == null) return false;
+
+        Dictionary<int, int> requiredItems = new();
+
+        foreach(QuestObjective objective in quest.objectives)
+        {
+            if(objective.type == ObjectiveType.CollectItem && int.TryParse(objective.objectiveID, out int itemID))
+            {
+                requiredItems[itemID] = objective.requiredAmount;
+            }    
+        }
+
+        Dictionary<int, int> itemCounts = InventoryController.Instance.GetItemCounts();
+        foreach(var item in requiredItems)
+        {
+            if(itemCounts.GetValueOrDefault(item.Key) < item.Value)
+            {
+                return false;
+            }
+        }
+        foreach(var itemRequirement in requiredItems)
+        {
+            //RemoveItemsFromInventory
+            InventoryController.Instance.RemoveItemsFromInventory(itemRequirement.Key, itemRequirement.Value);
+        }
+        return true;
     }
     public void LoadQuestProgress(List<QuestProgress> savedQuests)
     {

@@ -10,21 +10,24 @@ public class PlayerItemCollector : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.CompareTag("Item"))
-        {
-            Item item = collision.GetComponent<Item>();
-            if(item != null)
-            {
-                //Add Item into inventory
-                Debug.Log("Collecting item: " + item.name);
-                bool itemAdded = inventoryController.AddItem(collision.gameObject);
+        if (!collision.CompareTag("Item"))
+            return;
 
-                if(itemAdded)
-                {
-                    item.PickUp();
-                    Destroy(collision.gameObject);
-                }    
-            }
+        Item item = collision.GetComponent<Item>();
+
+        if (item == null || !item.TryStartCollection())
+            return;
+
+        bool itemAdded = inventoryController.AddItem(collision.gameObject);
+
+        if (itemAdded)
+        {
+            item.ShowPopUp();
+            Destroy(collision.gameObject);
+        }
+        else
+        {
+            item.ResetCollection();
         }
     }
 }
