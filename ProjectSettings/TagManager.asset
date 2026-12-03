@@ -60,6 +60,9 @@ TagManager:
   - name: Characters
     uniqueID: 1678338851
     locked: 0
+  - name: signboard
+    uniqueID: 3327577501
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

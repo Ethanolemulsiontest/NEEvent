@@ -1,60 +1,46 @@
 using UnityEngine;
-using UnityEngine.Tilemaps;
 
 public class CameraFollow : MonoBehaviour
 {
     public Transform player;
-    public Tilemap tilemap;
+    public BoxCollider2D cameraBounds;
 
     private Camera cam;
+    private float originalSize;
 
     void Start()
     {
         cam = GetComponent<Camera>();
+        originalSize = cam.orthographicSize;
     }
 
     void LateUpdate()
     {
-        if (player == null || tilemap == null)
+        if (player == null || cameraBounds == null)
             return;
 
-        Bounds bounds = tilemap.GetComponent<TilemapRenderer>().bounds;
+        Bounds bounds = cameraBounds.bounds;
+
+        cam.orthographicSize = Mathf.Min(
+            originalSize,
+            bounds.size.y / 2f,
+            bounds.size.x / (2f * cam.aspect)
+        );
 
         float halfHeight = cam.orthographicSize;
         float halfWidth = halfHeight * cam.aspect;
 
-        float x;
-        float y;
+        float x = Mathf.Clamp(
+            player.position.x,
+            bounds.min.x + halfWidth,
+            bounds.max.x - halfWidth
+        );
 
-        // X AXIS
-        if (bounds.size.x <= halfWidth * 2)
-        {
-            // Map is smaller than camera, center camera
-            x = bounds.center.x;
-        }
-        else
-        {
-            x = Mathf.Clamp(
-                player.position.x,
-                bounds.min.x + halfWidth,
-                bounds.max.x - halfWidth
-            );
-        }
-
-        // Y AXIS
-        if (bounds.size.y <= halfHeight * 2)
-        {
-            // Map is smaller than camera, center camera
-            y = bounds.center.y;
-        }
-        else
-        {
-            y = Mathf.Clamp(
-                player.position.y,
-                bounds.min.y + halfHeight,
-                bounds.max.y - halfHeight
-            );
-        }
+        float y = Mathf.Clamp(
+            player.position.y,
+            bounds.min.y + halfHeight,
+            bounds.max.y - halfHeight
+        );
 
         transform.position = new Vector3(x, y, -10f);
     }
