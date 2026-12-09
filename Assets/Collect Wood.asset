@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Quest
   questID: Cb856dc51-7956-44c6-9924-24f8741f46e7
   questName: Collect resources for Villager
-  description: We must Collect 2 wood to repair the buildings!
+  description: We must Collect 3 wood to repair the buildings!
   objectives:
   - objectiveID: 2
     description: Collect Wood for the Villager

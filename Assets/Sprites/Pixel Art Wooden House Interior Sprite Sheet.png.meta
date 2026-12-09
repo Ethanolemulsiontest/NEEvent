@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: ba4257847274ece4e84c6d7b75287214
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2310819557471186667
+    second: Pixel Art Wooden House Interior Sprite Sheet_0
+  - first:
+      213: -3090611657338999839
+    second: Pixel Art Wooden House Interior Sprite Sheet_1
+  - first:
+      213: -4781888389181415577
+    second: Pixel Art Wooden House Interior Sprite Sheet_2
+  - first:
+      213: 4171896218824542658
+    second: Pixel Art Wooden House Interior Sprite Sheet_3
+  - first:
+      213: 6693935832153346322
+    second: Pixel Art Wooden House Interior Sprite Sheet_4
+  - first:
+      213: -1110961508222206900
+    second: Pixel Art Wooden House Interior Sprite Sheet_5
+  - first:
+      213: -7438676629226239006
+    second: Pixel Art Wooden House Interior Sprite Sheet_6
+  - first:
+      213: -3451026610522721309
+    second: Pixel Art Wooden House Interior Sprite Sheet_7
+  - first:
+      213: -1830959328956980119
+    second: Pixel Art Wooden House Interior Sprite Sheet_8
+  - first:
+      213: 1634428409612152981
+    second: Pixel Art Wooden House Interior Sprite Sheet_9
+  - first:
+      213: 8803412248208974941
+    second: Pixel Art Wooden House Interior Sprite Sheet_10
+  - first:
+      213: 1599514223823551289
+    second: Pixel Art Wooden House Interior Sprite Sheet_11
+  - first:
+      213: 2782692117747246126
+    second: Pixel Art Wooden House Interior Sprite Sheet_12
+  - first:
+      213: 7830189956618814451
+    second: Pixel Art Wooden House Interior Sprite Sheet_13
+  - first:
+      213: -1772535150398169626
+    second: Pixel Art Wooden House Interior Sprite Sheet_14
+  - first:
+      213: 1803010659322884295
+    second: Pixel Art Wooden House Interior Sprite Sheet_15
+  - first:
+      213: -896481481621877487
+    second: Pixel Art Wooden House Interior Sprite Sheet_16
+  - first:
+      213: 8330828282308506253
+    second: Pixel Art Wooden House Interior Sprite Sheet_17
+  - first:
+      213: -5237919281471424631
+    second: Pixel Art Wooden House Interior Sprite Sheet_18
+  - first:
+      213: 5262177897692030969
+    second: Pixel Art Wooden House Interior Sprite Sheet_19
+  - first:
+      213: -5406621362986406757
+    second: Pixel Art Wooden House Interior Sprite Sheet_20
+  - first:
+      213: 935333948066174134
+    second: Pixel Art Wooden House Interior Sprite Sheet_21
+  - first:
+      213: 4328811227826912393
+    second: Pixel Art Wooden House Interior Sprite Sheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 701
+        width: 1460
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51197e01bd15eefd0800000000000000
+      internalID: -2310819557471186667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 524
+        width: 197
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eba0a98211fb15d0800000000000000
+      internalID: -3090611657338999839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 491
+        width: 199
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fd64778d153adb0800000000000000
+      internalID: -4781888389181415577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 463
+        width: 168
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c905d2e18d85e930800000000000000
+      internalID: 4171896218824542658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 513
+        width: 83
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21152c06c23a5ec50800000000000000
+      internalID: 6693935832153346322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 514
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c7847f4621590f0800000000000000
+      internalID: -1110961508222206900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 509
+        width: 175
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb48fb740384c890800000000000000
+      internalID: -7438676629226239006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 507
+        width: 199
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e37f51059d7b10d0800000000000000
+      internalID: -3451026610522721309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 475
+        width: 193
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964e45fe0302796e0800000000000000
+      internalID: -1830959328956980119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 317
+        width: 229
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5903dbd9af7aea610800000000000000
+      internalID: 1634428409612152981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 346
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54a1d91cc00c2a70800000000000000
+      internalID: 8803412248208974941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 321
+        width: 105
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bff2446bd923610800000000000000
+      internalID: 1599514223823551289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 329
+        width: 103
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24aa9ddcbb1e9620800000000000000
+      internalID: 2782692117747246126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 340
+        width: 127
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f38818874c6aac60800000000000000
+      internalID: 7830189956618814451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 342
+        width: 104
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed9f980ca0b667e0800000000000000
+      internalID: -1772535150398169626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 316
+        width: 342
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0fe2354a4950910800000000000000
+      internalID: 1803010659322884295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 327
+        width: 131
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d463c97de0f83f0800000000000000
+      internalID: -896481481621877487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 409
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82b6c32f2c0d9370800000000000000
+      internalID: 8330828282308506253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 0
+        width: 183
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987f9b94a2c2f47b0800000000000000
+      internalID: -5237919281471424631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 108
+        width: 118
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f768d0fae2070940800000000000000
+      internalID: 5262177897692030969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 125
+        width: 181
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c28201482d7f4b0800000000000000
+      internalID: -5406621362986406757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 25
+        width: 453
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b419d82549fafc00800000000000000
+      internalID: 935333948066174134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden House Interior Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 97
+        width: 118
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c785e60e6031c30800000000000000
+      internalID: 4328811227826912393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Wooden House Interior Sprite Sheet_0: -2310819557471186667
+      Pixel Art Wooden House Interior Sprite Sheet_1: -3090611657338999839
+      Pixel Art Wooden House Interior Sprite Sheet_10: 8803412248208974941
+      Pixel Art Wooden House Interior Sprite Sheet_11: 1599514223823551289
+      Pixel Art Wooden House Interior Sprite Sheet_12: 2782692117747246126
+      Pixel Art Wooden House Interior Sprite Sheet_13: 7830189956618814451
+      Pixel Art Wooden House Interior Sprite Sheet_14: -1772535150398169626
+      Pixel Art Wooden House Interior Sprite Sheet_15: 1803010659322884295
+      Pixel Art Wooden House Interior Sprite Sheet_16: -896481481621877487
+      Pixel Art Wooden House Interior Sprite Sheet_17: 8330828282308506253
+      Pixel Art Wooden House Interior Sprite Sheet_18: -5237919281471424631
+      Pixel Art Wooden House Interior Sprite Sheet_19: 5262177897692030969
+      Pixel Art Wooden House Interior Sprite Sheet_2: -4781888389181415577
+      Pixel Art Wooden House Interior Sprite Sheet_20: -5406621362986406757
+      Pixel Art Wooden House Interior Sprite Sheet_21: 935333948066174134
+      Pixel Art Wooden House Interior Sprite Sheet_22: 4328811227826912393
+      Pixel Art Wooden House Interior Sprite Sheet_3: 4171896218824542658
+      Pixel Art Wooden House Interior Sprite Sheet_4: 6693935832153346322
+      Pixel Art Wooden House Interior Sprite Sheet_5: -1110961508222206900
+      Pixel Art Wooden House Interior Sprite Sheet_6: -7438676629226239006
+      Pixel Art Wooden House Interior Sprite Sheet_7: -3451026610522721309
+      Pixel Art Wooden House Interior Sprite Sheet_8: -1830959328956980119
+      Pixel Art Wooden House Interior Sprite Sheet_9: 1634428409612152981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -3062,7 +3062,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransition
   sceneName: Main Town area
-  spawnPointName: Supply to main
+  spawnPointName: SupplyToMain
 --- !u!61 &540198916
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3118,7 +3118,7 @@ Transform:
   m_GameObject: {fileID: 540198914}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.71, y: -6.08, z: 0}
+  m_LocalPosition: {x: 14.71, y: -6.27, z: 0}
   m_LocalScale: {x: 2.7854, y: 2.7854, z: 2.7854}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3386,7 +3386,7 @@ Transform:
   m_GameObject: {fileID: 667552362}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.47, y: -3.68, z: 0}
+  m_LocalPosition: {x: 14.47, y: -2.82, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14281,6 +14281,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 909368484}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &8263816667471415828
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.84018
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.09844
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004839302563499859, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8477816310438635289, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
+      propertyPath: m_Name
+      value: Spawn manager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a254d4c94f2913c4a9a0b55125392794, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -14305,3 +14362,4 @@ SceneRoots:
   - {fileID: 667552363}
   - {fileID: 1134368401}
   - {fileID: 213436280}
+  - {fileID: 8263816667471415828}
