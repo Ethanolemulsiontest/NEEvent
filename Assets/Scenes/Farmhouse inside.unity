@@ -9249,6 +9249,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   activateQuests: []
+  handinQuestID: []
 --- !u!114 &1836065811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9267,6 +9268,7 @@ MonoBehaviour:
   itemPrefabs:
   - {fileID: 1533228643462280226, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
   - {fileID: 181111788426908543, guid: e195e643b7601144797f92a5adc3df06, type: 3}
+  hotbarPanel: {fileID: 0}
 --- !u!114 &1836065812
 MonoBehaviour:
   m_ObjectHideFlags: 0

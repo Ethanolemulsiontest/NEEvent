@@ -5049,7 +5049,7 @@ Transform:
   m_GameObject: {fileID: 1000301026}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.13, y: -6.35, z: 0}
+  m_LocalPosition: {x: 12.13, y: -5.44, z: 0}
   m_LocalScale: {x: 2.7854, y: 2.7854, z: 2.7854}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12766,6 +12766,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   activateQuests: []
+  handinQuestID: []
 --- !u!114 &1836065811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12784,6 +12785,7 @@ MonoBehaviour:
   itemPrefabs:
   - {fileID: 1533228643462280226, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
   - {fileID: 181111788426908543, guid: e195e643b7601144797f92a5adc3df06, type: 3}
+  hotbarPanel: {fileID: 0}
 --- !u!114 &1836065812
 MonoBehaviour:
   m_ObjectHideFlags: 0
