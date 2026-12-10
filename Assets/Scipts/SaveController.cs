@@ -11,6 +11,7 @@ public class SaveController : MonoBehaviour
     private InventoryController inventoryController;
     private HotbarController hotbarController;
     private Chest[] chests;
+    private ShopNPC[] shops;
     void Start()
     {
         InitializeComponents();
@@ -23,6 +24,7 @@ public class SaveController : MonoBehaviour
         inventoryController = FindAnyObjectByType<InventoryController>();
         hotbarController = FindAnyObjectByType<HotbarController>();
         chests = FindObjectsByType<Chest>();
+        shops = FindObjectsByType<ShopNPC>();
     }
     // Update is called once per frame
     public void SaveGame()
@@ -34,25 +36,54 @@ public class SaveController : MonoBehaviour
             hotbarSaveData = hotbarController.GetHotbarItems(),
             chestSaveData = GetChestState(),
             questProgressData = QuestController.Instance.activateQuests, 
-            handinQuestIDs = QuestController.Instance.handinQuestID
-            
+            handinQuestIDs = QuestController.Instance.handinQuestID,
+            playerGold = CurrencyController.Instance.GetGold(),
+            hasSavedGold = true,
+            shopStates = GetShopStates()
+
         };
         File.WriteAllText(saveLocation, JsonUtility.ToJson(saveData));
     }
-    
+
+    private List<ShopInstanceData> GetShopStates()
+    {
+        List<ShopInstanceData> shopStates = new List<ShopInstanceData>();
+        foreach(var shop in shops)
+        {
+            ShopInstanceData shopData = new ShopInstanceData
+            {
+                shopID = shop.shopID,
+                stock = new List<ShopItemData>()
+            };
+
+            foreach(var stockItem in shop.GetCurrentStock())
+            {
+                shopData.stock.Add(new ShopItemData
+                {
+                    itemID = stockItem.itemID,
+                    quantity = stockItem.quantity
+                });
+            }
+            shopStates.Add(shopData);
+        }
+        return shopStates;
+    }
+
     private List<ChestSaveData> GetChestState()
     {
         List<ChestSaveData> chestStates = new List<ChestSaveData>();
 
-        foreach(Chest chest in chests)
+        foreach (Chest chest in chests)
         {
             ChestSaveData chestSaveData = new ChestSaveData
             {
                 chestID = chest.ChestID,
                 isOpened = chest.IsOpened
             };
-            
+
+            chestStates.Add(chestSaveData);
         }
+
         return chestStates;
     }
 
@@ -69,6 +100,12 @@ public class SaveController : MonoBehaviour
 
             LoadChestState(saveData.chestSaveData);
 
+            LoadShopStates(saveData.shopStates);
+            if (saveData.hasSavedGold)
+            {
+                CurrencyController.Instance.SetGold(saveData.playerGold);
+            }
+ 
             QuestController.Instance.LoadQuestProgress(saveData.questProgressData);
             QuestController.Instance.handinQuestID = saveData.handinQuestIDs;
         }
@@ -78,6 +115,31 @@ public class SaveController : MonoBehaviour
 
             inventoryController.SetInventoryItems(new List<InventorySaveData>());
             hotbarController.SetHotbarItems(new List<InventorySaveData>());
+        }
+    }
+
+    private void LoadShopStates(List<ShopInstanceData> shopStates)
+    {
+        if (shopStates == null) return;
+        foreach (var shop in shops)
+        {
+            ShopInstanceData shopData = shopStates.FirstOrDefault(s => s.shopID == shop.shopID);
+
+            if(shopData != null)
+            {
+                List<ShopNPC.ShopStockItem> loadedStock = new List<ShopNPC.ShopStockItem>();
+
+                foreach(var itemData in shopData.stock)
+                {
+                    loadedStock.Add(new ShopNPC.ShopStockItem
+                    {
+                        itemID = itemData.itemID,
+                        quantity = itemData.quantity
+
+                    });
+                }
+                shop.SetStock(loadedStock);
+            }
         }
     }
     private void LoadChestState(List<ChestSaveData> chestStates)

@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class PlayerMovment : MonoBehaviour
@@ -16,6 +17,16 @@ public class PlayerMovment : MonoBehaviour
 
     private void FixedUpdate()
     {
+        // Prevent movement while game is paused
+        if (PauseController.IsGamePaused)
+        {
+            rb.linearVelocity = Vector2.zero;
+
+            animator.SetBool("IsMoving", false);
+
+            return;
+        }
+
         Vector2 direction = movementJoystick.Direction;
 
         // Movement

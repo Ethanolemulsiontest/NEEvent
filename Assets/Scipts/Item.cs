@@ -9,12 +9,22 @@ public class Item : MonoBehaviour
     public string Name;
     public int quantity = 1;
 
+    //Shop Fields
+    public int buyPrice = 10;
+    [Range(0, 1)]
+    public float sellPriceMultiplier = 0.5f;
+
     private TMP_Text quantityText;
 
     private void Awake()
     {
         quantityText = GetComponentInChildren<TMP_Text>();
         UpdateQuantityDisplay();
+    }
+
+    public int GetSellPrice()
+    {
+        return Mathf.RoundToInt(buyPrice * sellPriceMultiplier);
     }
 
     public void UpdateQuantityDisplay()

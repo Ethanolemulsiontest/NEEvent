@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class NPC : MonoBehaviour, IInteractable
 {
     public NPCDialogue dialogueData;
-    private DialogueController dialogueUI;
+    public UnityEngine.UI.Button menuButton; private DialogueController dialogueUI;
     private int dialogueIndex;
     private bool isTyping, isDialogueActive;
 
@@ -24,11 +24,12 @@ public class NPC : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        if (dialogueData == null)
+        if (dialogueData == null || (PauseController.IsGamePaused && !isDialogueActive))
             return;
 
         if (isDialogueActive)
         {
+
             NextLine();
         }
         else
@@ -53,7 +54,12 @@ public class NPC : MonoBehaviour, IInteractable
             dialogueIndex = dialogueData.questCompletedIndex;
         }
         isDialogueActive = true;
+        PauseController.SetPause(true);
 
+        if (menuButton != null)
+        {
+            menuButton.interactable = false;
+        }
         dialogueUI.SetNPCInfo(dialogueData.npcName, dialogueData.npcPortrait);
         dialogueUI.ShowDialogueUI(true);
 
@@ -172,6 +178,13 @@ private void SyncQuestState()
 
         StopAllCoroutines();
         isDialogueActive = false;
+        PauseController.SetPause(false);
+
+        if (menuButton != null)
+        {
+            menuButton.interactable = true;
+        }
+
         dialogueUI.SetDialogueText("");
         dialogueUI.ShowDialogueUI(false);
     }

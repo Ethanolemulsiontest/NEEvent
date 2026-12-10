@@ -22,7 +22,7 @@ MonoBehaviour:
   - Oh.. Ok..
   - Hope you change your mind..
   - Good Luck getting the wood!
-  - Thank you for the wood!
+  - Thank you for the wood! Here is 20 Gold for your help!
   autoProgressLines: 00y
   endDialogueLines: 0000000100010101y
   autoProgressDelay: 1.5

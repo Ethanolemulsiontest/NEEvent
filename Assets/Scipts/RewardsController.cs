@@ -22,6 +22,7 @@ public class RewardsController : MonoBehaviour
                     GiveItemReward(reward.rewardID, reward.amount);
                     break;
                 case RewardType.Coin:
+                    CurrencyController.Instance.AddGold(reward.amount);
                     break;
                 case RewardType.Experience:
                     break;

@@ -22,6 +22,6 @@ MonoBehaviour:
     requiredAmount: 3
     currentAmount: 0
   questRewards:
-  - type: 0
-    rewardID: 3
+  - type: 1
+    rewardID: 0
     amount: 20

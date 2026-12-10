@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: Name
       value: Wood
       objectReference: {fileID: 0}
+    - target: {fileID: -4021539914562899331, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
+      propertyPath: buyPrice
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 1533228643462280226, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_Name
       value: WoodItem Variant
