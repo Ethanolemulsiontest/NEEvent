@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 878568d50a721c74e8dcd2f6e881b136, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Hungry Villager
+  npcPortrait: {fileID: -7527145504033472756, guid: e2395a6f08f785340a33792e5ac24061, type: 3}
+  dialogueLines:
+  - Hi, I haven't eaten for Days..
+  - Are you able to spare me some food?
+  - I will gift you something in exchange.
+  - Thanks you.
+  - Oh.. Ok..
+  - Hope you change your mind..
+  - I am so hungry....
+  - Thank you so much! Here is something that might be useful to you.
+  autoProgressLines: 00y
+  endDialogueLines: 0000000001010101y
+  autoProgressDelay: 1.5
+  typingSpeed: 0
+  voiceSound: {fileID: 8300000, guid: b8240c1f9619ed24487feb8777e44cdd, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 2
+    choices:
+    - Sure!
+    - No
+    nextDialogueIndexes: 0300000004000000i
+    givesQuest: 0100y
+  questInProgressIndex: 6
+  questCompletedIndex: 7
+  quest: {fileID: 11400000, guid: 0dd1c529efddf9e4faddf73c797d8718, type: 2}
