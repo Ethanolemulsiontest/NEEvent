@@ -14,6 +14,11 @@ public class QuestController : MonoBehaviour
     private QuestUI questUI;
     private InventoryController subscribedInventory;
 
+    //Ethan added
+    public PlayerRole selectedDailyRole;
+    public int dailyQuestCount;
+    public bool hasSelectedRole;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -79,11 +84,11 @@ public class QuestController : MonoBehaviour
         }
     }
 
-    public void AcceptQuest(Quest quest)
+    public void AcceptQuest(Quest quest, QuestSource source = QuestSource.NPC)
     {
         if (IsQuestActive(quest.questID)) return;
 
-        activateQuests.Add(new QuestProgress(quest));
+        activateQuests.Add(new QuestProgress(quest, source));
 
         CheckInventoryForQuests();
         UpdateQuestUI();

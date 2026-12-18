@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d18efccbb54de4cb2b737e8ff5004c, type: 3}
+  m_Name: Treat NPCs
+  m_EditorClassIdentifier: Assembly-CSharp::Quest
+  questID: T9b6de1af-7939-4812-b0b8-406af6b2bb5d
+  questName: Treat NPCS
+  description: 
+  objectives:
+  - objectiveID: 
+    description: Treat villagers
+    type: 0
+    requiredAmount: 2
+    currentAmount: 0
+  questRewards:
+  - type: 0
+    rewardID: 0
+    amount: 10
+  requiredRole: 2

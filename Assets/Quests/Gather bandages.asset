@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d18efccbb54de4cb2b737e8ff5004c, type: 3}
+  m_Name: Gather bandages
+  m_EditorClassIdentifier: Assembly-CSharp::Quest
+  questID: F41fe5b6d-7500-4361-a7be-f183368d97e3
+  questName: Gather Bandages
+  description: 
+  objectives:
+  - objectiveID: 
+    description: Gather bandages
+    type: 0
+    requiredAmount: 3
+    currentAmount: 0
+  questRewards:
+  - type: 4
+    rewardID: 0
+    amount: 10
+  requiredRole: 2

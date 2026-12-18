@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: 2ae19b89ef9e69041a8b0d66c9c1e923
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3202590158759571870
+    second: Pixel Art Survival Item Sprite Sheet_0
+  - first:
+      213: -2208208127574691869
+    second: Pixel Art Survival Item Sprite Sheet_1
+  - first:
+      213: -699591557620704482
+    second: Pixel Art Survival Item Sprite Sheet_2
+  - first:
+      213: -3965106599460735693
+    second: Pixel Art Survival Item Sprite Sheet_3
+  - first:
+      213: -8500819972968293351
+    second: Pixel Art Survival Item Sprite Sheet_4
+  - first:
+      213: 2682672419458652877
+    second: Pixel Art Survival Item Sprite Sheet_5
+  - first:
+      213: 1325162240477874162
+    second: Pixel Art Survival Item Sprite Sheet_6
+  - first:
+      213: 4306863700607680984
+    second: Pixel Art Survival Item Sprite Sheet_7
+  - first:
+      213: -489497860938598952
+    second: Pixel Art Survival Item Sprite Sheet_8
+  - first:
+      213: 4002573958321295496
+    second: Pixel Art Survival Item Sprite Sheet_9
+  - first:
+      213: 2455383521003279747
+    second: Pixel Art Survival Item Sprite Sheet_10
+  - first:
+      213: 8104779404673339831
+    second: Pixel Art Survival Item Sprite Sheet_11
+  - first:
+      213: -1960860442031906567
+    second: Pixel Art Survival Item Sprite Sheet_12
+  - first:
+      213: 7348475075533064893
+    second: Pixel Art Survival Item Sprite Sheet_13
+  - first:
+      213: 51180600586632934
+    second: Pixel Art Survival Item Sprite Sheet_14
+  - first:
+      213: -6278323058678617736
+    second: Pixel Art Survival Item Sprite Sheet_15
+  - first:
+      213: -8925598722412980445
+    second: Pixel Art Survival Item Sprite Sheet_16
+  - first:
+      213: -2254089436466020265
+    second: Pixel Art Survival Item Sprite Sheet_17
+  - first:
+      213: 6653930222582635637
+    second: Pixel Art Survival Item Sprite Sheet_18
+  - first:
+      213: 5177842574442249653
+    second: Pixel Art Survival Item Sprite Sheet_19
+  - first:
+      213: 7968560863799245354
+    second: Pixel Art Survival Item Sprite Sheet_20
+  - first:
+      213: -7419997430751828178
+    second: Pixel Art Survival Item Sprite Sheet_21
+  - first:
+      213: 23997231258214129
+    second: Pixel Art Survival Item Sprite Sheet_22
+  - first:
+      213: -5439559371477915648
+    second: Pixel Art Survival Item Sprite Sheet_23
+  - first:
+      213: -1708539768633776366
+    second: Pixel Art Survival Item Sprite Sheet_24
+  - first:
+      213: 4525183352939915509
+    second: Pixel Art Survival Item Sprite Sheet_25
+  - first:
+      213: -8011892672075928497
+    second: Pixel Art Survival Item Sprite Sheet_26
+  - first:
+      213: -4789272661930154917
+    second: Pixel Art Survival Item Sprite Sheet_27
+  - first:
+      213: 5117763993928354091
+    second: Pixel Art Survival Item Sprite Sheet_28
+  - first:
+      213: -7282101412536372828
+    second: Pixel Art Survival Item Sprite Sheet_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 571
+        width: 374
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e49f9f73d1e83d0800000000000000
+      internalID: -3202590158759571870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 557
+        width: 485
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efa7c5586eda51e0800000000000000
+      internalID: -2208208127574691869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 878
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bd7285f2d8a46f0800000000000000
+      internalID: -699591557620704482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 555
+        width: 379
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335f59a4e8c19f8c0800000000000000
+      internalID: -3965106599460735693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 579
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cddab1645070a80800000000000000
+      internalID: -8500819972968293351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 304
+        width: 360
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca12922a54ca3520800000000000000
+      internalID: 2682672419458652877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 582
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7c175690ce36210800000000000000
+      internalID: 1325162240477874162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 566
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1ceba87bd05cb30800000000000000
+      internalID: 4306863700607680984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 579
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5f078f944f439f0800000000000000
+      internalID: -489497860938598952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 573
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88058fcfecffb8730800000000000000
+      internalID: 4002573958321295496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 582
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3859fbc9d46431220800000000000000
+      internalID: 2455383521003279747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 571
+        width: 362
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1d4767de5f97070800000000000000
+      internalID: 8104779404673339831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 600
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0a29a21df99c4e0800000000000000
+      internalID: -1960860442031906567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 279
+        width: 368
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbac5f5b5270bf560800000000000000
+      internalID: 7348475075533064893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 561
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee7b5d2c74d5b000800000000000000
+      internalID: 51180600586632934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 305
+        width: 405
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879215e217aeed8a0800000000000000
+      internalID: -6278323058678617736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 386
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327d4e67047e12480800000000000000
+      internalID: -8925598722412980445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 126
+        width: 439
+        height: 431
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7508b77a99dd7b0e0800000000000000
+      internalID: -2254089436466020265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 317
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c164d8842875c50800000000000000
+      internalID: 6653930222582635637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 291
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd368853646bd740800000000000000
+      internalID: 5177842574442249653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 289
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a75d9e2e3069e60800000000000000
+      internalID: 7968560863799245354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 273
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27e9b946afd60990800000000000000
+      internalID: -7419997430751828178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 15
+        width: 243
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe1dbcca51455000800000000000000
+      internalID: 23997231258214129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 15
+        width: 441
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0086968529dc284b0800000000000000
+      internalID: -5439559371477915648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 0
+        width: 400
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217a4f5f12c0a48e0800000000000000
+      internalID: -1708539768633776366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8ae77b84eacce30800000000000000
+      internalID: 4525183352939915509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 0
+        width: 322
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ceb56401a00d090800000000000000
+      internalID: -8011892672075928497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 17
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54e92d73e5198db0800000000000000
+      internalID: -4789272661930154917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 61
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b294266cc33f50740800000000000000
+      internalID: 5117763993928354091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Item Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a13667f857c0fa90800000000000000
+      internalID: -7282101412536372828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Survival Item Sprite Sheet_0: -3202590158759571870
+      Pixel Art Survival Item Sprite Sheet_1: -2208208127574691869
+      Pixel Art Survival Item Sprite Sheet_10: 2455383521003279747
+      Pixel Art Survival Item Sprite Sheet_11: 8104779404673339831
+      Pixel Art Survival Item Sprite Sheet_12: -1960860442031906567
+      Pixel Art Survival Item Sprite Sheet_13: 7348475075533064893
+      Pixel Art Survival Item Sprite Sheet_14: 51180600586632934
+      Pixel Art Survival Item Sprite Sheet_15: -6278323058678617736
+      Pixel Art Survival Item Sprite Sheet_16: -8925598722412980445
+      Pixel Art Survival Item Sprite Sheet_17: -2254089436466020265
+      Pixel Art Survival Item Sprite Sheet_18: 6653930222582635637
+      Pixel Art Survival Item Sprite Sheet_19: 5177842574442249653
+      Pixel Art Survival Item Sprite Sheet_2: -699591557620704482
+      Pixel Art Survival Item Sprite Sheet_20: 7968560863799245354
+      Pixel Art Survival Item Sprite Sheet_21: -7419997430751828178
+      Pixel Art Survival Item Sprite Sheet_22: 23997231258214129
+      Pixel Art Survival Item Sprite Sheet_23: -5439559371477915648
+      Pixel Art Survival Item Sprite Sheet_24: -1708539768633776366
+      Pixel Art Survival Item Sprite Sheet_25: 4525183352939915509
+      Pixel Art Survival Item Sprite Sheet_26: -8011892672075928497
+      Pixel Art Survival Item Sprite Sheet_27: -4789272661930154917
+      Pixel Art Survival Item Sprite Sheet_28: 5117763993928354091
+      Pixel Art Survival Item Sprite Sheet_29: -7282101412536372828
+      Pixel Art Survival Item Sprite Sheet_3: -3965106599460735693
+      Pixel Art Survival Item Sprite Sheet_4: -8500819972968293351
+      Pixel Art Survival Item Sprite Sheet_5: 2682672419458652877
+      Pixel Art Survival Item Sprite Sheet_6: 1325162240477874162
+      Pixel Art Survival Item Sprite Sheet_7: 4306863700607680984
+      Pixel Art Survival Item Sprite Sheet_8: -489497860938598952
+      Pixel Art Survival Item Sprite Sheet_9: 4002573958321295496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

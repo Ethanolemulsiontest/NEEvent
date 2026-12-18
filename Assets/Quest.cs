@@ -12,6 +12,7 @@ public class Quest : ScriptableObject
     public string description;
     public List<QuestObjective> objectives;
     public List<QuestReward> questRewards;
+    public PlayerRole.Role requiredRole;
 
     private void OnValidate()
     {
@@ -38,15 +39,24 @@ public class QuestObjective
 
 public enum ObjectiveType { CollectItem, DefeatEnemy, ReachLocation, TalkNPC, Custom }
 
+//Ethan added
+public enum QuestSource
+{
+    NPC,
+    BulletinBoard
+}
+
 [System.Serializable]
 public class QuestProgress
 {
     public Quest quest;
+    public QuestSource source;
     public List<QuestObjective> objectives;
 
-    public QuestProgress(Quest quest)
+    public QuestProgress(Quest quest, QuestSource source)
     {
         this.quest = quest;
+        this.source = source;
         objectives = new List<QuestObjective>();
 
         foreach (var obj in quest.objectives)
@@ -74,4 +84,11 @@ public class QuestReward
     public int amount = 1;
 }
 
-public enum RewardType { Item, Coin, Experience, Custom}
+public enum RewardType
+{
+    Item,
+    Coin,
+    Experience,
+    Custom,
+    Progress
+}
