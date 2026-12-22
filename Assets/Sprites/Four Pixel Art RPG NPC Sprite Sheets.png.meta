@@ -1,0 +1,615 @@
+fileFormatVersion: 2
+guid: aa0690b324f44b04b9c693e7c3baa977
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4148597240509015407
+    second: Four Pixel Art RPG NPC Sprite Sheets_0
+  - first:
+      213: -7990902179355488538
+    second: Four Pixel Art RPG NPC Sprite Sheets_1
+  - first:
+      213: 2528545529694686561
+    second: Four Pixel Art RPG NPC Sprite Sheets_2
+  - first:
+      213: 3393724985230201770
+    second: Four Pixel Art RPG NPC Sprite Sheets_3
+  - first:
+      213: 3302690893873689293
+    second: Four Pixel Art RPG NPC Sprite Sheets_4
+  - first:
+      213: 3454148890809944162
+    second: Four Pixel Art RPG NPC Sprite Sheets_5
+  - first:
+      213: -7641692148402344251
+    second: Four Pixel Art RPG NPC Sprite Sheets_6
+  - first:
+      213: 6943346906405683776
+    second: Four Pixel Art RPG NPC Sprite Sheets_7
+  - first:
+      213: 215153409952473599
+    second: Four Pixel Art RPG NPC Sprite Sheets_8
+  - first:
+      213: 1240164708578141212
+    second: Four Pixel Art RPG NPC Sprite Sheets_9
+  - first:
+      213: 3971246796805743071
+    second: Four Pixel Art RPG NPC Sprite Sheets_10
+  - first:
+      213: 8395068724057774507
+    second: Four Pixel Art RPG NPC Sprite Sheets_11
+  - first:
+      213: -3120094645057707309
+    second: Four Pixel Art RPG NPC Sprite Sheets_12
+  - first:
+      213: 8426198188804056402
+    second: Four Pixel Art RPG NPC Sprite Sheets_13
+  - first:
+      213: -2528314635908309590
+    second: Four Pixel Art RPG NPC Sprite Sheets_14
+  - first:
+      213: -3108479629685341360
+    second: Four Pixel Art RPG NPC Sprite Sheets_15
+  - first:
+      213: 7190546433999021226
+    second: Four Pixel Art RPG NPC Sprite Sheets_16
+  - first:
+      213: 7595430996829570523
+    second: Four Pixel Art RPG NPC Sprite Sheets_17
+  - first:
+      213: -5356816137847422767
+    second: Four Pixel Art RPG NPC Sprite Sheets_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 573
+        width: 98
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a5b4b3ac83d66c0800000000000000
+      internalID: -4148597240509015407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_2
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 576
+        width: 92
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d8adf23c2371320800000000000000
+      internalID: 2528545529694686561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_3
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 574
+        width: 102
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa39302b4eee81f20800000000000000
+      internalID: 3393724985230201770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_4
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 570
+        width: 105
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2324c9ed385dd20800000000000000
+      internalID: 3302690893873689293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_5
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 343
+        width: 409
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26849068d1a9fef20800000000000000
+      internalID: 3454148890809944162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_6
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 403
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce269b7a7143f590800000000000000
+      internalID: -7641692148402344251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 348
+        width: 404
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0424e945939bb5060800000000000000
+      internalID: 6943346906405683776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_8
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 340
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff16e6ce2e06cf200800000000000000
+      internalID: 215153409952473599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_9
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 344
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14a6c55b33f53110800000000000000
+      internalID: 1240164708578141212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_10
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 345
+        width: 101
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1a30fcbe3bc1730800000000000000
+      internalID: 3971246796805743071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_12
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 345
+        width: 98
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2acb7837233b4d0800000000000000
+      internalID: -3120094645057707309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_13
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 338
+        width: 426
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255a4badb9edfe470800000000000000
+      internalID: 8426198188804056402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 414
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad9346fb3f99ecd0800000000000000
+      internalID: -2528314635908309590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_15
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 25
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05341190f367cd4d0800000000000000
+      internalID: -3108479629685341360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_16
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 23
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4a67372e3f9c360800000000000000
+      internalID: 7190546433999021226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_17
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 0
+        width: 392
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd58402df34686960800000000000000
+      internalID: 7595430996829570523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_18
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 0
+        width: 422
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d04680ba14c8a5b0800000000000000
+      internalID: -5356816137847422767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_19
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 345
+        width: 88
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b1dbc01fd69dd488659513228fb1f7
+      internalID: 756227859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four Pixel Art RPG NPC Sprite Sheets_20
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 345
+        width: 86
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e86b159d42442684db8f1dca18ee15f4
+      internalID: -1767856790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f74d190579d30ef468d8dc3d0a1dcf51
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Four Pixel Art RPG NPC Sprite Sheets_0: -4148597240509015407
+      Four Pixel Art RPG NPC Sprite Sheets_1: -7990902179355488538
+      Four Pixel Art RPG NPC Sprite Sheets_10: 3971246796805743071
+      Four Pixel Art RPG NPC Sprite Sheets_11: 8395068724057774507
+      Four Pixel Art RPG NPC Sprite Sheets_12: -3120094645057707309
+      Four Pixel Art RPG NPC Sprite Sheets_13: 8426198188804056402
+      Four Pixel Art RPG NPC Sprite Sheets_14: -2528314635908309590
+      Four Pixel Art RPG NPC Sprite Sheets_15: -3108479629685341360
+      Four Pixel Art RPG NPC Sprite Sheets_16: 7190546433999021226
+      Four Pixel Art RPG NPC Sprite Sheets_17: 7595430996829570523
+      Four Pixel Art RPG NPC Sprite Sheets_18: -5356816137847422767
+      Four Pixel Art RPG NPC Sprite Sheets_19: 756227859
+      Four Pixel Art RPG NPC Sprite Sheets_2: 2528545529694686561
+      Four Pixel Art RPG NPC Sprite Sheets_20: -1767856790
+      Four Pixel Art RPG NPC Sprite Sheets_3: 3393724985230201770
+      Four Pixel Art RPG NPC Sprite Sheets_4: 3302690893873689293
+      Four Pixel Art RPG NPC Sprite Sheets_5: 3454148890809944162
+      Four Pixel Art RPG NPC Sprite Sheets_6: -7641692148402344251
+      Four Pixel Art RPG NPC Sprite Sheets_7: 6943346906405683776
+      Four Pixel Art RPG NPC Sprite Sheets_8: 215153409952473599
+      Four Pixel Art RPG NPC Sprite Sheets_9: 1240164708578141212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

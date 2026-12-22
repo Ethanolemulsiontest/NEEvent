@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 61113be55c881d64b91e7ad89509126e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6873264547478017079
+    second: Retro Pixel Hero Sprite Sheet_0
+  - first:
+      213: -5914085390132132192
+    second: Retro Pixel Hero Sprite Sheet_1
+  - first:
+      213: 1411282216702487161
+    second: Retro Pixel Hero Sprite Sheet_2
+  - first:
+      213: -6883559800565946132
+    second: Retro Pixel Hero Sprite Sheet_3
+  - first:
+      213: 1633931020638655312
+    second: Retro Pixel Hero Sprite Sheet_4
+  - first:
+      213: 1847944896384243274
+    second: Retro Pixel Hero Sprite Sheet_5
+  - first:
+      213: 8781879660962967354
+    second: Retro Pixel Hero Sprite Sheet_6
+  - first:
+      213: -7997468844590553576
+    second: Retro Pixel Hero Sprite Sheet_7
+  - first:
+      213: -1209156449890540740
+    second: Retro Pixel Hero Sprite Sheet_8
+  - first:
+      213: 2631094047352623195
+    second: Retro Pixel Hero Sprite Sheet_9
+  - first:
+      213: -7143826381883516969
+    second: Retro Pixel Hero Sprite Sheet_10
+  - first:
+      213: -7714491173596770801
+    second: Retro Pixel Hero Sprite Sheet_11
+  - first:
+      213: -2726557355278703838
+    second: Retro Pixel Hero Sprite Sheet_12
+  - first:
+      213: -4950590094295624564
+    second: Retro Pixel Hero Sprite Sheet_13
+  - first:
+      213: -7789826544228785851
+    second: Retro Pixel Hero Sprite Sheet_14
+  - first:
+      213: 7891777785712183214
+    second: Retro Pixel Hero Sprite Sheet_15
+  - first:
+      213: 4562119664817049655
+    second: Retro Pixel Hero Sprite Sheet_16
+  - first:
+      213: 4384310078037893839
+    second: Retro Pixel Hero Sprite Sheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 186
+        width: 509
+        height: 686
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb69486f424d90a0800000000000000
+      internalID: -6873264547478017079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 789
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6c8ddfba2fceda0800000000000000
+      internalID: -5914085390132132192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 632
+        width: 145
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97aa064e2b1e59310800000000000000
+      internalID: 1411282216702487161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 630
+        width: 185
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8ab1105dea870a0800000000000000
+      internalID: -6883559800565946132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 631
+        width: 404
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05398a83b93eca610800000000000000
+      internalID: 1633931020638655312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 0
+        width: 170
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a469a79a71835a910800000000000000
+      internalID: 1847944896384243274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 397
+        width: 149
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fece3f5018fd970800000000000000
+      internalID: 8781879660962967354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 0
+        width: 164
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8162def4578430190800000000000000
+      internalID: -7997468844590553576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 394
+        width: 156
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33e66e7d96383fe0800000000000000
+      internalID: -1209156449890540740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 156
+        width: 183
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50191f8816838420800000000000000
+      internalID: 2631094047352623195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 160
+        width: 149
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7d4ca51c70cdc90800000000000000
+      internalID: -7143826381883516969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 392
+        width: 153
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ec0e6962f90f490800000000000000
+      internalID: -7714491173596770801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 0
+        width: 136
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22362e20882592ad0800000000000000
+      internalID: -2726557355278703838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 129
+        width: 291
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8411f0e988fb4bb0800000000000000
+      internalID: -4950590094295624564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 161
+        width: 152
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541a551c70af4e390800000000000000
+      internalID: -7789826544228785851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 0
+        width: 144
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea781bb651a358d60800000000000000
+      internalID: 7891777785712183214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 63
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7309e3cf9a7ef4f30800000000000000
+      internalID: 4562119664817049655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Pixel Hero Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 26
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc22d9279c238dc30800000000000000
+      internalID: 4384310078037893839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Retro Pixel Hero Sprite Sheet_0: -6873264547478017079
+      Retro Pixel Hero Sprite Sheet_1: -5914085390132132192
+      Retro Pixel Hero Sprite Sheet_10: -7143826381883516969
+      Retro Pixel Hero Sprite Sheet_11: -7714491173596770801
+      Retro Pixel Hero Sprite Sheet_12: -2726557355278703838
+      Retro Pixel Hero Sprite Sheet_13: -4950590094295624564
+      Retro Pixel Hero Sprite Sheet_14: -7789826544228785851
+      Retro Pixel Hero Sprite Sheet_15: 7891777785712183214
+      Retro Pixel Hero Sprite Sheet_16: 4562119664817049655
+      Retro Pixel Hero Sprite Sheet_17: 4384310078037893839
+      Retro Pixel Hero Sprite Sheet_2: 1411282216702487161
+      Retro Pixel Hero Sprite Sheet_3: -6883559800565946132
+      Retro Pixel Hero Sprite Sheet_4: 1633931020638655312
+      Retro Pixel Hero Sprite Sheet_5: 1847944896384243274
+      Retro Pixel Hero Sprite Sheet_6: 8781879660962967354
+      Retro Pixel Hero Sprite Sheet_7: -7997468844590553576
+      Retro Pixel Hero Sprite Sheet_8: -1209156449890540740
+      Retro Pixel Hero Sprite Sheet_9: 2631094047352623195
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
