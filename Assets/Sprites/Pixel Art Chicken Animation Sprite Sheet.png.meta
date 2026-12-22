@@ -1,0 +1,749 @@
+fileFormatVersion: 2
+guid: d6a47b11a798cbb478eeb11b711003c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 671665750940328175
+    second: Pixel Art Chicken Animation Sprite Sheet_0
+  - first:
+      213: -551900304692551156
+    second: Pixel Art Chicken Animation Sprite Sheet_1
+  - first:
+      213: 3974051924310174936
+    second: Pixel Art Chicken Animation Sprite Sheet_2
+  - first:
+      213: -207025821125792602
+    second: Pixel Art Chicken Animation Sprite Sheet_3
+  - first:
+      213: 8936861397457431626
+    second: Pixel Art Chicken Animation Sprite Sheet_4
+  - first:
+      213: -1442615658365232771
+    second: Pixel Art Chicken Animation Sprite Sheet_5
+  - first:
+      213: 9053702535168964216
+    second: Pixel Art Chicken Animation Sprite Sheet_6
+  - first:
+      213: 6515284948146007451
+    second: Pixel Art Chicken Animation Sprite Sheet_7
+  - first:
+      213: -6970914324565144428
+    second: Pixel Art Chicken Animation Sprite Sheet_8
+  - first:
+      213: 2376339179225067590
+    second: Pixel Art Chicken Animation Sprite Sheet_9
+  - first:
+      213: 7859039124002175260
+    second: Pixel Art Chicken Animation Sprite Sheet_10
+  - first:
+      213: -2499142762748937429
+    second: Pixel Art Chicken Animation Sprite Sheet_11
+  - first:
+      213: 2015786642581937580
+    second: Pixel Art Chicken Animation Sprite Sheet_12
+  - first:
+      213: 6370302692805866537
+    second: Pixel Art Chicken Animation Sprite Sheet_13
+  - first:
+      213: -7241077309437052787
+    second: Pixel Art Chicken Animation Sprite Sheet_14
+  - first:
+      213: -9176094656640115178
+    second: Pixel Art Chicken Animation Sprite Sheet_15
+  - first:
+      213: 7892434541248760588
+    second: Pixel Art Chicken Animation Sprite Sheet_16
+  - first:
+      213: 8133826852788616119
+    second: Pixel Art Chicken Animation Sprite Sheet_17
+  - first:
+      213: -2597078306193864521
+    second: Pixel Art Chicken Animation Sprite Sheet_18
+  - first:
+      213: 5211411345514878773
+    second: Pixel Art Chicken Animation Sprite Sheet_19
+  - first:
+      213: 2176116020029583717
+    second: Pixel Art Chicken Animation Sprite Sheet_20
+  - first:
+      213: -4808479661471221012
+    second: Pixel Art Chicken Animation Sprite Sheet_21
+  - first:
+      213: -4334806997491360683
+    second: Pixel Art Chicken Animation Sprite Sheet_22
+  - first:
+      213: 2328442666976233401
+    second: Pixel Art Chicken Animation Sprite Sheet_23
+  - first:
+      213: 8812000244053042931
+    second: Pixel Art Chicken Animation Sprite Sheet_24
+  - first:
+      213: -5400338105403310512
+    second: Pixel Art Chicken Animation Sprite Sheet_25
+  - first:
+      213: -2501547797274320264
+    second: Pixel Art Chicken Animation Sprite Sheet_26
+  - first:
+      213: -4103779653439894816
+    second: Pixel Art Chicken Animation Sprite Sheet_27
+  - first:
+      213: -5227283829779813329
+    second: Pixel Art Chicken Animation Sprite Sheet_28
+  - first:
+      213: 8567034324939951131
+    second: Pixel Art Chicken Animation Sprite Sheet_29
+  - first:
+      213: 456514954576924409
+    second: Pixel Art Chicken Animation Sprite Sheet_30
+  - first:
+      213: -9173193959377196780
+    second: Pixel Art Chicken Animation Sprite Sheet_31
+  - first:
+      213: 8532253763206772464
+    second: Pixel Art Chicken Animation Sprite Sheet_32
+  - first:
+      213: 8628011585468989891
+    second: Pixel Art Chicken Animation Sprite Sheet_33
+  - first:
+      213: 719907672452534467
+    second: Pixel Art Chicken Animation Sprite Sheet_34
+  - first:
+      213: -5781942537571812172
+    second: Pixel Art Chicken Animation Sprite Sheet_35
+  - first:
+      213: 5126945262204140336
+    second: Pixel Art Chicken Animation Sprite Sheet_36
+  - first:
+      213: 440714124374289813
+    second: Pixel Art Chicken Animation Sprite Sheet_37
+  - first:
+      213: 7337624624794972838
+    second: Pixel Art Chicken Animation Sprite Sheet_38
+  - first:
+      213: -4382947167257224464
+    second: Pixel Art Chicken Animation Sprite Sheet_39
+  - first:
+      213: -6980974116353084494
+    second: Pixel Art Chicken Animation Sprite Sheet_40
+  - first:
+      213: -6465436599566011510
+    second: Pixel Art Chicken Animation Sprite Sheet_41
+  - first:
+      213: 8917701112616984729
+    second: Pixel Art Chicken Animation Sprite Sheet_42
+  - first:
+      213: -518610003588770875
+    second: Pixel Art Chicken Animation Sprite Sheet_43
+  - first:
+      213: 6250582545644449012
+    second: Pixel Art Chicken Animation Sprite Sheet_44
+  - first:
+      213: -8983145394440941982
+    second: Pixel Art Chicken Animation Sprite Sheet_45
+  - first:
+      213: -1469659818026298114
+    second: Pixel Art Chicken Animation Sprite Sheet_46
+  - first:
+      213: 7886672566638355264
+    second: Pixel Art Chicken Animation Sprite Sheet_47
+  - first:
+      213: -938953239428081179
+    second: Pixel Art Chicken Animation Sprite Sheet_48
+  - first:
+      213: -316929059706377642
+    second: Pixel Art Chicken Animation Sprite Sheet_49
+  - first:
+      213: 8591532833346581454
+    second: Pixel Art Chicken Animation Sprite Sheet_50
+  - first:
+      213: 1938974688124950183
+    second: Pixel Art Chicken Animation Sprite Sheet_51
+  - first:
+      213: -2568543119623978590
+    second: Pixel Art Chicken Animation Sprite Sheet_52
+  - first:
+      213: 3360023058866723357
+    second: Pixel Art Chicken Animation Sprite Sheet_53
+  - first:
+      213: -6865320260805551741
+    second: Pixel Art Chicken Animation Sprite Sheet_54
+  - first:
+      213: -3172919815316760308
+    second: Pixel Art Chicken Animation Sprite Sheet_55
+  - first:
+      213: 898568485329682356
+    second: Pixel Art Chicken Animation Sprite Sheet_56
+  - first:
+      213: -6262779748397864205
+    second: Pixel Art Chicken Animation Sprite Sheet_57
+  - first:
+      213: 7846950259640390937
+    second: Pixel Art Chicken Animation Sprite Sheet_58
+  - first:
+      213: 6953783203981969767
+    second: Pixel Art Chicken Animation Sprite Sheet_59
+  - first:
+      213: -5380282821507938109
+    second: Pixel Art Chicken Animation Sprite Sheet_60
+  - first:
+      213: 7839978551486937965
+    second: Pixel Art Chicken Animation Sprite Sheet_61
+  - first:
+      213: 5505952037136401494
+    second: Pixel Art Chicken Animation Sprite Sheet_62
+  - first:
+      213: -1330810240450745221
+    second: Pixel Art Chicken Animation Sprite Sheet_63
+  - first:
+      213: -8938108687049524237
+    second: Pixel Art Chicken Animation Sprite Sheet_64
+  - first:
+      213: 895781009667530170
+    second: Pixel Art Chicken Animation Sprite Sheet_65
+  - first:
+      213: -467409247253056819
+    second: Pixel Art Chicken Animation Sprite Sheet_66
+  - first:
+      213: 8447668549446851126
+    second: Pixel Art Chicken Animation Sprite Sheet_67
+  - first:
+      213: -6144474499475358722
+    second: Pixel Art Chicken Animation Sprite Sheet_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 796
+        width: 175
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce95a671c160c70800000000000000
+      internalID: 8936861397457431626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 798
+        width: 183
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7959b7b3bccafbe0800000000000000
+      internalID: -1442615658365232771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 798
+        width: 178
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d21b01421fa6a50800000000000000
+      internalID: 6515284948146007451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 797
+        width: 170
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ccc94fa56524f90800000000000000
+      internalID: -6970914324565144428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 550
+        width: 172
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c56a8a00ca7d3c0800000000000000
+      internalID: -4334806997491360683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 553
+        width: 178
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b74bfcd44a405020800000000000000
+      internalID: 2328442666976233401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 551
+        width: 177
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05efd68fa152e05b0800000000000000
+      internalID: -5400338105403310512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 546
+        width: 175
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872adca3887b84dd0800000000000000
+      internalID: -2501547797274320264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 295
+        width: 152
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fce46055b78eb650800000000000000
+      internalID: 6250582545644449012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 33
+        width: 151
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e49a6cbd4755380800000000000000
+      internalID: -8983145394440941982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 33
+        width: 160
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ae33903ba0a9bf0800000000000000
+      internalID: -316929059706377642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 295
+        width: 162
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec37abf87914b3770800000000000000
+      internalID: 8591532833346581454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 299
+        width: 158
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a10a8434a3ba5cd0800000000000000
+      internalID: -2568543119623978590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 31
+        width: 159
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a5fdc7b2331ae20800000000000000
+      internalID: 3360023058866723357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 37
+        width: 155
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3899469c89b79b0a0800000000000000
+      internalID: -6865320260805551741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Chicken Animation Sprite Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 286
+        width: 155
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c091f332d3687f3d0800000000000000
+      internalID: -3172919815316760308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1046f12b06c88ea4aa3ed4644a13a2b2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Art Chicken Animation Sprite Sheet_0: 671665750940328175
+      Pixel Art Chicken Animation Sprite Sheet_1: -551900304692551156
+      Pixel Art Chicken Animation Sprite Sheet_10: 7859039124002175260
+      Pixel Art Chicken Animation Sprite Sheet_11: -2499142762748937429
+      Pixel Art Chicken Animation Sprite Sheet_12: 2015786642581937580
+      Pixel Art Chicken Animation Sprite Sheet_13: 6370302692805866537
+      Pixel Art Chicken Animation Sprite Sheet_14: -7241077309437052787
+      Pixel Art Chicken Animation Sprite Sheet_15: -9176094656640115178
+      Pixel Art Chicken Animation Sprite Sheet_16: 7892434541248760588
+      Pixel Art Chicken Animation Sprite Sheet_17: 8133826852788616119
+      Pixel Art Chicken Animation Sprite Sheet_18: -2597078306193864521
+      Pixel Art Chicken Animation Sprite Sheet_19: 5211411345514878773
+      Pixel Art Chicken Animation Sprite Sheet_2: 3974051924310174936
+      Pixel Art Chicken Animation Sprite Sheet_20: 2176116020029583717
+      Pixel Art Chicken Animation Sprite Sheet_21: -4808479661471221012
+      Pixel Art Chicken Animation Sprite Sheet_22: -4334806997491360683
+      Pixel Art Chicken Animation Sprite Sheet_23: 2328442666976233401
+      Pixel Art Chicken Animation Sprite Sheet_24: 8812000244053042931
+      Pixel Art Chicken Animation Sprite Sheet_25: -5400338105403310512
+      Pixel Art Chicken Animation Sprite Sheet_26: -2501547797274320264
+      Pixel Art Chicken Animation Sprite Sheet_27: -4103779653439894816
+      Pixel Art Chicken Animation Sprite Sheet_28: -5227283829779813329
+      Pixel Art Chicken Animation Sprite Sheet_29: 8567034324939951131
+      Pixel Art Chicken Animation Sprite Sheet_3: -207025821125792602
+      Pixel Art Chicken Animation Sprite Sheet_30: 456514954576924409
+      Pixel Art Chicken Animation Sprite Sheet_31: -9173193959377196780
+      Pixel Art Chicken Animation Sprite Sheet_32: 8532253763206772464
+      Pixel Art Chicken Animation Sprite Sheet_33: 8628011585468989891
+      Pixel Art Chicken Animation Sprite Sheet_34: 719907672452534467
+      Pixel Art Chicken Animation Sprite Sheet_35: -5781942537571812172
+      Pixel Art Chicken Animation Sprite Sheet_36: 5126945262204140336
+      Pixel Art Chicken Animation Sprite Sheet_37: 440714124374289813
+      Pixel Art Chicken Animation Sprite Sheet_38: 7337624624794972838
+      Pixel Art Chicken Animation Sprite Sheet_39: -4382947167257224464
+      Pixel Art Chicken Animation Sprite Sheet_4: 8936861397457431626
+      Pixel Art Chicken Animation Sprite Sheet_40: -6980974116353084494
+      Pixel Art Chicken Animation Sprite Sheet_41: -6465436599566011510
+      Pixel Art Chicken Animation Sprite Sheet_42: 8917701112616984729
+      Pixel Art Chicken Animation Sprite Sheet_43: -518610003588770875
+      Pixel Art Chicken Animation Sprite Sheet_44: 6250582545644449012
+      Pixel Art Chicken Animation Sprite Sheet_45: -8983145394440941982
+      Pixel Art Chicken Animation Sprite Sheet_46: -1469659818026298114
+      Pixel Art Chicken Animation Sprite Sheet_47: 7886672566638355264
+      Pixel Art Chicken Animation Sprite Sheet_48: -938953239428081179
+      Pixel Art Chicken Animation Sprite Sheet_49: -316929059706377642
+      Pixel Art Chicken Animation Sprite Sheet_5: -1442615658365232771
+      Pixel Art Chicken Animation Sprite Sheet_50: 8591532833346581454
+      Pixel Art Chicken Animation Sprite Sheet_51: 1938974688124950183
+      Pixel Art Chicken Animation Sprite Sheet_52: -2568543119623978590
+      Pixel Art Chicken Animation Sprite Sheet_53: 3360023058866723357
+      Pixel Art Chicken Animation Sprite Sheet_54: -6865320260805551741
+      Pixel Art Chicken Animation Sprite Sheet_55: -3172919815316760308
+      Pixel Art Chicken Animation Sprite Sheet_56: 898568485329682356
+      Pixel Art Chicken Animation Sprite Sheet_57: -6262779748397864205
+      Pixel Art Chicken Animation Sprite Sheet_58: 7846950259640390937
+      Pixel Art Chicken Animation Sprite Sheet_59: 6953783203981969767
+      Pixel Art Chicken Animation Sprite Sheet_6: 9053702535168964216
+      Pixel Art Chicken Animation Sprite Sheet_60: -5380282821507938109
+      Pixel Art Chicken Animation Sprite Sheet_61: 7839978551486937965
+      Pixel Art Chicken Animation Sprite Sheet_62: 5505952037136401494
+      Pixel Art Chicken Animation Sprite Sheet_63: -1330810240450745221
+      Pixel Art Chicken Animation Sprite Sheet_64: -8938108687049524237
+      Pixel Art Chicken Animation Sprite Sheet_65: 895781009667530170
+      Pixel Art Chicken Animation Sprite Sheet_66: -467409247253056819
+      Pixel Art Chicken Animation Sprite Sheet_67: 8447668549446851126
+      Pixel Art Chicken Animation Sprite Sheet_68: -6144474499475358722
+      Pixel Art Chicken Animation Sprite Sheet_7: 6515284948146007451
+      Pixel Art Chicken Animation Sprite Sheet_8: -6970914324565144428
+      Pixel Art Chicken Animation Sprite Sheet_9: 2376339179225067590
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
