@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d18efccbb54de4cb2b737e8ff5004c, type: 3}
+  m_Name: EndQuest
+  m_EditorClassIdentifier: Assembly-CSharp::Quest
+  questID: f33a7279-f8e5-425a-bb01-89f59555a840
+  questName: The Way Out
+  description: 
+  objectives:
+  - objectiveID: 
+    description: It seems we need some items to repair this truck.
+    type: 0
+    requiredAmount: 3
+    currentAmount: 0
+  questRewards:
+  - type: 2
+    rewardID: 0
+    amount: 0
+  requiredRole: 0

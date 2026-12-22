@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -4021539914562899331, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: ID
-      value: 7
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -4021539914562899331, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: Name
-      value: Egg
+      value: Water Bucket
       objectReference: {fileID: 0}
     - target: {fileID: -4021539914562899331, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: sellPriceMultiplier
@@ -22,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1533228643462280226, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_Name
-      value: Wheat Variant 3
+      value: Water Bucket
       objectReference: {fileID: 0}
     - target: {fileID: 2276836057615745014, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_Pivot.x
@@ -55,14 +55,6 @@ PrefabInstance:
     - target: {fileID: 2276836057615745014, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_SizeDelta.y
       value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 2276836057615745014, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2276836057615745014, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 2276836057615745014, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -115,11 +107,11 @@ PrefabInstance:
     - target: {fileID: 2359802408048193349, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -3965106599460735693, guid: 2ae19b89ef9e69041a8b0d66c9c1e923, type: 3}
+      objectReference: {fileID: -3202590158759571870, guid: 2ae19b89ef9e69041a8b0d66c9c1e923, type: 3}
     - target: {fileID: 9140227593872052147, guid: 9a35109f9495c7646adbb440fcf917c9, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -3965106599460735693, guid: 2ae19b89ef9e69041a8b0d66c9c1e923, type: 3}
+      objectReference: {fileID: -1499311420, guid: cca284b556077a14ba806f7e131fc0e5, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

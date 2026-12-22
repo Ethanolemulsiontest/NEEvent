@@ -13,6 +13,13 @@ public class PlayerMovment : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+
+        // Find the joystick that survived the scene transition
+        movementJoystick = FindAnyObjectByType<Joystick>();
+        if (movementJoystick == null)
+        {
+            Debug.LogError("Movement Joystick not found!");
+        }
     }
 
     private void FixedUpdate()
@@ -21,11 +28,11 @@ public class PlayerMovment : MonoBehaviour
         if (PauseController.IsGamePaused)
         {
             rb.linearVelocity = Vector2.zero;
-
             animator.SetBool("IsMoving", false);
-
             return;
         }
+
+        if (movementJoystick == null) return;
 
         Vector2 direction = movementJoystick.Direction;
 
