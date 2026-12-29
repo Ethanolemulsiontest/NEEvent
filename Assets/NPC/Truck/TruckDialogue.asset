@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 878568d50a721c74e8dcd2f6e881b136, type: 3}
-  m_Name: 
+  m_Name: TruckDialogue
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   npcName: 'Truck '
   npcPortrait: {fileID: 3573036208370857778, guid: 274081592460071409cac9b660760f73, type: 3}

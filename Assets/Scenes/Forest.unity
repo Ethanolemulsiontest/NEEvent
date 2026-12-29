@@ -2454,7 +2454,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59035aa0f844c334eb26bd4469d55e96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  dialogueData: {fileID: 11400000, guid: 607eac9e48b636542b8dfcad43a62dd8, type: 2}
+  dialogueData: {fileID: 11400000, guid: aa0bff606ac797d47a7e6b9012473157, type: 2}
   menuButton: {fileID: 0}
 --- !u!61 &571514269
 BoxCollider2D:

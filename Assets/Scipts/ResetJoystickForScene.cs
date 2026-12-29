@@ -24,10 +24,6 @@ public class ResetJoystickOnSceneLoad : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Don't reset while the player is still holding the joystick
-        if (Input.touchCount > 0 || Input.GetMouseButton(0))
-            return;
-
         if (joystick != null && EventSystem.current != null)
         {
             joystick.OnPointerUp(

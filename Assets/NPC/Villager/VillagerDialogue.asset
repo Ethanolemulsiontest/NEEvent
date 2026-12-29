@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 878568d50a721c74e8dcd2f6e881b136, type: 3}
-  m_Name: 
+  m_Name: VillagerDialogue
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   npcName: 'Villager '
   npcPortrait: {fileID: -7527145504033472756, guid: e2395a6f08f785340a33792e5ac24061, type: 3}
