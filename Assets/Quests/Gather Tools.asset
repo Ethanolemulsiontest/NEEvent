@@ -16,8 +16,8 @@ MonoBehaviour:
   questName: Gather Tools
   description: 
   objectives:
-  - objectiveID: 
-    description: 
+  - objectiveID: 8
+    description: Get Tools from the supply shed
     type: 0
     requiredAmount: 3
     currentAmount: 0

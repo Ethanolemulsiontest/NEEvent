@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Repair house
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 16
     description: 
     type: 0
     requiredAmount: 1

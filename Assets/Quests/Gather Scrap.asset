@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Gather Scrap
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 11
     description: 
     type: 0
     requiredAmount: 2

@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Draw Water
   description: Go draw water
   objectives:
-  - objectiveID: 
+  - objectiveID: 5
     description: Go to the well and draw water
     type: 0
     requiredAmount: 1

@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Harvest Crops
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 6
     description: Collect 5 eggs
     type: 0
     requiredAmount: 5

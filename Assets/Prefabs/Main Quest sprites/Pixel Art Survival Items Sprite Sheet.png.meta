@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: 807491728a593d148b9b3d9078df4af7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4635529453410349120
+    second: Pixel Art Survival Items Sprite Sheet_0
+  - first:
+      213: 1594308524280540956
+    second: Pixel Art Survival Items Sprite Sheet_1
+  - first:
+      213: 8357237634171394311
+    second: Pixel Art Survival Items Sprite Sheet_2
+  - first:
+      213: -4686555116563225616
+    second: Pixel Art Survival Items Sprite Sheet_3
+  - first:
+      213: 340260819849354060
+    second: Pixel Art Survival Items Sprite Sheet_4
+  - first:
+      213: 7149890168076674089
+    second: Pixel Art Survival Items Sprite Sheet_5
+  - first:
+      213: -490559968088233104
+    second: Pixel Art Survival Items Sprite Sheet_6
+  - first:
+      213: 8431967964592499520
+    second: Pixel Art Survival Items Sprite Sheet_7
+  - first:
+      213: 2826915341404695450
+    second: Pixel Art Survival Items Sprite Sheet_8
+  - first:
+      213: -7761037383086688462
+    second: Pixel Art Survival Items Sprite Sheet_9
+  - first:
+      213: -7514653281132802475
+    second: Pixel Art Survival Items Sprite Sheet_10
+  - first:
+      213: 5685517393171143067
+    second: Pixel Art Survival Items Sprite Sheet_11
+  - first:
+      213: -4890489021265524659
+    second: Pixel Art Survival Items Sprite Sheet_12
+  - first:
+      213: 7499877750253868580
+    second: Pixel Art Survival Items Sprite Sheet_13
+  - first:
+      213: 74010580320786605
+    second: Pixel Art Survival Items Sprite Sheet_14
+  - first:
+      213: -3909387612987121049
+    second: Pixel Art Survival Items Sprite Sheet_15
+  - first:
+      213: -8810829580517733421
+    second: Pixel Art Survival Items Sprite Sheet_16
+  - first:
+      213: 1395285384189558445
+    second: Pixel Art Survival Items Sprite Sheet_17
+  - first:
+      213: 7876287723688551314
+    second: Pixel Art Survival Items Sprite Sheet_18
+  - first:
+      213: -8777873305336525607
+    second: Pixel Art Survival Items Sprite Sheet_19
+  - first:
+      213: 6789439340870218570
+    second: Pixel Art Survival Items Sprite Sheet_20
+  - first:
+      213: 8248955358197590576
+    second: Pixel Art Survival Items Sprite Sheet_21
+  - first:
+      213: -1607728524382875073
+    second: Pixel Art Survival Items Sprite Sheet_22
+  - first:
+      213: -8431808421791625268
+    second: Pixel Art Survival Items Sprite Sheet_23
+  - first:
+      213: 1615202160786084076
+    second: Pixel Art Survival Items Sprite Sheet_24
+  - first:
+      213: -6292516744241285064
+    second: Pixel Art Survival Items Sprite Sheet_25
+  - first:
+      213: -3993191849003589459
+    second: Pixel Art Survival Items Sprite Sheet_26
+  - first:
+      213: 7585228490602175339
+    second: Pixel Art Survival Items Sprite Sheet_27
+  - first:
+      213: -8261008125051412770
+    second: Pixel Art Survival Items Sprite Sheet_28
+  - first:
+      213: 5575352020042382059
+    second: Pixel Art Survival Items Sprite Sheet_29
+  - first:
+      213: 1043241372141922428
+    second: Pixel Art Survival Items Sprite Sheet_30
+  - first:
+      213: -5886828253677322711
+    second: Pixel Art Survival Items Sprite Sheet_31
+  - first:
+      213: 1434999419611379232
+    second: Pixel Art Survival Items Sprite Sheet_32
+  - first:
+      213: -486419625932217287
+    second: Pixel Art Survival Items Sprite Sheet_33
+  - first:
+      213: -2191003295974435271
+    second: Pixel Art Survival Items Sprite Sheet_34
+  - first:
+      213: 3538857205468067916
+    second: Pixel Art Survival Items Sprite Sheet_35
+  - first:
+      213: -7270557712495818320
+    second: Pixel Art Survival Items Sprite Sheet_36
+  - first:
+      213: -4075202224010219267
+    second: Pixel Art Survival Items Sprite Sheet_37
+  - first:
+      213: -2202800609281543455
+    second: Pixel Art Survival Items Sprite Sheet_38
+  - first:
+      213: 5028782097766333076
+    second: Pixel Art Survival Items Sprite Sheet_39
+  - first:
+      213: 7573888895544548391
+    second: Pixel Art Survival Items Sprite Sheet_40
+  - first:
+      213: 3003492407284439866
+    second: Pixel Art Survival Items Sprite Sheet_41
+  - first:
+      213: 9030178811193589841
+    second: Pixel Art Survival Items Sprite Sheet_42
+  - first:
+      213: 435799830345462197
+    second: Pixel Art Survival Items Sprite Sheet_43
+  - first:
+      213: 4611222622983699522
+    second: Pixel Art Survival Items Sprite Sheet_44
+  - first:
+      213: 1053622500530226448
+    second: Pixel Art Survival Items Sprite Sheet_45
+  - first:
+      213: -1892767538403557309
+    second: Pixel Art Survival Items Sprite Sheet_46
+  - first:
+      213: -7840794559533960369
+    second: Pixel Art Survival Items Sprite Sheet_47
+  - first:
+      213: 7033899403419043162
+    second: Pixel Art Survival Items Sprite Sheet_48
+  - first:
+      213: -2610679125822518585
+    second: Pixel Art Survival Items Sprite Sheet_49
+  - first:
+      213: 373403567739924917
+    second: Pixel Art Survival Items Sprite Sheet_50
+  - first:
+      213: 3819446587279401062
+    second: Pixel Art Survival Items Sprite Sheet_51
+  - first:
+      213: 4676357846211751721
+    second: Pixel Art Survival Items Sprite Sheet_52
+  - first:
+      213: 1096320190632387789
+    second: Pixel Art Survival Items Sprite Sheet_53
+  - first:
+      213: 5012629843116369296
+    second: Pixel Art Survival Items Sprite Sheet_54
+  - first:
+      213: -9105920926836604497
+    second: Pixel Art Survival Items Sprite Sheet_55
+  - first:
+      213: 5030497621434583482
+    second: Pixel Art Survival Items Sprite Sheet_56
+  - first:
+      213: 5749944999803862707
+    second: Pixel Art Survival Items Sprite Sheet_57
+  - first:
+      213: -6353686079169462840
+    second: Pixel Art Survival Items Sprite Sheet_58
+  - first:
+      213: 1957125728732221802
+    second: Pixel Art Survival Items Sprite Sheet_59
+  - first:
+      213: 4503165774330510734
+    second: Pixel Art Survival Items Sprite Sheet_60
+  - first:
+      213: -1470467816267639597
+    second: Pixel Art Survival Items Sprite Sheet_61
+  - first:
+      213: 3060555621135392618
+    second: Pixel Art Survival Items Sprite Sheet_62
+  - first:
+      213: 7563129595008652568
+    second: Pixel Art Survival Items Sprite Sheet_63
+  - first:
+      213: 2538334368865918041
+    second: Pixel Art Survival Items Sprite Sheet_64
+  - first:
+      213: -8768710291183690015
+    second: Pixel Art Survival Items Sprite Sheet_65
+  - first:
+      213: -4808661851584311971
+    second: Pixel Art Survival Items Sprite Sheet_66
+  - first:
+      213: 6414817077772595911
+    second: Pixel Art Survival Items Sprite Sheet_67
+  - first:
+      213: 485968656961575120
+    second: Pixel Art Survival Items Sprite Sheet_68
+  - first:
+      213: 8527685631746646043
+    second: Pixel Art Survival Items Sprite Sheet_69
+  - first:
+      213: -1208810168664737027
+    second: Pixel Art Survival Items Sprite Sheet_70
+  - first:
+      213: -1613318541361872429
+    second: Pixel Art Survival Items Sprite Sheet_71
+  - first:
+      213: 8389400967320144459
+    second: Pixel Art Survival Items Sprite Sheet_72
+  - first:
+      213: 9090008548119913710
+    second: Pixel Art Survival Items Sprite Sheet_73
+  - first:
+      213: 1016432752203408859
+    second: Pixel Art Survival Items Sprite Sheet_74
+  - first:
+      213: -3084288951547488175
+    second: Pixel Art Survival Items Sprite Sheet_75
+  - first:
+      213: -6136518221846312119
+    second: Pixel Art Survival Items Sprite Sheet_76
+  - first:
+      213: -7591789594600610473
+    second: Pixel Art Survival Items Sprite Sheet_77
+  - first:
+      213: 5889711816554878457
+    second: Pixel Art Survival Items Sprite Sheet_78
+  - first:
+      213: 1883073677709350403
+    second: Pixel Art Survival Items Sprite Sheet_79
+  - first:
+      213: 9070214533469878563
+    second: Pixel Art Survival Items Sprite Sheet_80
+  - first:
+      213: 725101005342068003
+    second: Pixel Art Survival Items Sprite Sheet_81
+  - first:
+      213: 2487376080458329080
+    second: Pixel Art Survival Items Sprite Sheet_82
+  - first:
+      213: -8504322300257807323
+    second: Pixel Art Survival Items Sprite Sheet_83
+  - first:
+      213: -4689178697428642878
+    second: Pixel Art Survival Items Sprite Sheet_84
+  - first:
+      213: -6868601988751191163
+    second: Pixel Art Survival Items Sprite Sheet_85
+  - first:
+      213: 5913093448474352900
+    second: Pixel Art Survival Items Sprite Sheet_86
+  - first:
+      213: -5504468542926584405
+    second: Pixel Art Survival Items Sprite Sheet_87
+  - first:
+      213: -4569268937962890185
+    second: Pixel Art Survival Items Sprite Sheet_88
+  - first:
+      213: -1851225378197087782
+    second: Pixel Art Survival Items Sprite Sheet_89
+  - first:
+      213: -7838285469399450731
+    second: Pixel Art Survival Items Sprite Sheet_90
+  - first:
+      213: 7976988618351343761
+    second: Pixel Art Survival Items Sprite Sheet_91
+  - first:
+      213: -5426779608366165478
+    second: Pixel Art Survival Items Sprite Sheet_92
+  - first:
+      213: 1400340156197252549
+    second: Pixel Art Survival Items Sprite Sheet_93
+  - first:
+      213: 1064244448445507955
+    second: Pixel Art Survival Items Sprite Sheet_94
+  - first:
+      213: 3405961018870585275
+    second: Pixel Art Survival Items Sprite Sheet_95
+  - first:
+      213: 8551465835443954109
+    second: Pixel Art Survival Items Sprite Sheet_96
+  - first:
+      213: 7133889200835004559
+    second: Pixel Art Survival Items Sprite Sheet_97
+  - first:
+      213: 6383622369585280628
+    second: Pixel Art Survival Items Sprite Sheet_98
+  - first:
+      213: -142576376896345406
+    second: Pixel Art Survival Items Sprite Sheet_99
+  - first:
+      213: 8146360275713772967
+    second: Pixel Art Survival Items Sprite Sheet_100
+  - first:
+      213: 7085544373881215754
+    second: Pixel Art Survival Items Sprite Sheet_101
+  - first:
+      213: 2420727710925397071
+    second: Pixel Art Survival Items Sprite Sheet_102
+  - first:
+      213: 2602593505068279387
+    second: Pixel Art Survival Items Sprite Sheet_103
+  - first:
+      213: 8814840540250889042
+    second: Pixel Art Survival Items Sprite Sheet_104
+  - first:
+      213: 414297786626133776
+    second: Pixel Art Survival Items Sprite Sheet_105
+  - first:
+      213: 2731730866972682371
+    second: Pixel Art Survival Items Sprite Sheet_106
+  - first:
+      213: -9222695959909341971
+    second: Pixel Art Survival Items Sprite Sheet_107
+  - first:
+      213: 8594762389792053172
+    second: Pixel Art Survival Items Sprite Sheet_108
+  - first:
+      213: 8687236365478507597
+    second: Pixel Art Survival Items Sprite Sheet_109
+  - first:
+      213: -9056125923642102861
+    second: Pixel Art Survival Items Sprite Sheet_110
+  - first:
+      213: -626668067422233532
+    second: Pixel Art Survival Items Sprite Sheet_111
+  - first:
+      213: -6924008000451435491
+    second: Pixel Art Survival Items Sprite Sheet_112
+  - first:
+      213: -8119795452921189012
+    second: Pixel Art Survival Items Sprite Sheet_113
+  - first:
+      213: 2287880813630498491
+    second: Pixel Art Survival Items Sprite Sheet_114
+  - first:
+      213: -8235257363759376337
+    second: Pixel Art Survival Items Sprite Sheet_115
+  - first:
+      213: -928228336005835342
+    second: Pixel Art Survival Items Sprite Sheet_116
+  - first:
+      213: -127172860056415695
+    second: Pixel Art Survival Items Sprite Sheet_117
+  - first:
+      213: -2852586819260370146
+    second: Pixel Art Survival Items Sprite Sheet_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 328
+        width: 302
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04072605a75b45040800000000000000
+      internalID: 4635529453410349120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 611
+        width: 309
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f6e14e72f102610800000000000000
+      internalID: 1594308524280540956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 608
+        width: 243
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709df48895fdaf370800000000000000
+      internalID: 8357237634171394311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 599
+        width: 233
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3a5f0b3f206feb0800000000000000
+      internalID: -4686555116563225616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 609
+        width: 304
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b9a12b969d8b400800000000000000
+      internalID: 340260819849354060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 317
+        width: 324
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c30375b8a5eff30800000000000000
+      internalID: 4611222622983699522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 322
+        width: 312
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca42d2ca2105cbd0800000000000000
+      internalID: -2610679125822518585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 322
+        width: 335
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1700501989e2500800000000000000
+      internalID: 373403567739924917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 36
+        width: 304
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b832d9035b6daa0800000000000000
+      internalID: -6136518221846312119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 42
+        width: 243
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d41b9c583101a00800000000000000
+      internalID: 725101005342068003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 38
+        width: 261
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fba582dd5fe48220800000000000000
+      internalID: 2487376080458329080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Survival Items Sprite Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 31
+        width: 290
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9df55a3502f46e0800000000000000
+      internalID: -1851225378197087782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 574ebba5671695946bb181b15b49f1ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Survival Items Sprite Sheet_0: 4635529453410349120
+      Pixel Art Survival Items Sprite Sheet_1: 1594308524280540956
+      Pixel Art Survival Items Sprite Sheet_10: -7514653281132802475
+      Pixel Art Survival Items Sprite Sheet_100: 8146360275713772967
+      Pixel Art Survival Items Sprite Sheet_101: 7085544373881215754
+      Pixel Art Survival Items Sprite Sheet_102: 2420727710925397071
+      Pixel Art Survival Items Sprite Sheet_103: 2602593505068279387
+      Pixel Art Survival Items Sprite Sheet_104: 8814840540250889042
+      Pixel Art Survival Items Sprite Sheet_105: 414297786626133776
+      Pixel Art Survival Items Sprite Sheet_106: 2731730866972682371
+      Pixel Art Survival Items Sprite Sheet_107: -9222695959909341971
+      Pixel Art Survival Items Sprite Sheet_108: 8594762389792053172
+      Pixel Art Survival Items Sprite Sheet_109: 8687236365478507597
+      Pixel Art Survival Items Sprite Sheet_11: 5685517393171143067
+      Pixel Art Survival Items Sprite Sheet_110: -9056125923642102861
+      Pixel Art Survival Items Sprite Sheet_111: -626668067422233532
+      Pixel Art Survival Items Sprite Sheet_112: -6924008000451435491
+      Pixel Art Survival Items Sprite Sheet_113: -8119795452921189012
+      Pixel Art Survival Items Sprite Sheet_114: 2287880813630498491
+      Pixel Art Survival Items Sprite Sheet_115: -8235257363759376337
+      Pixel Art Survival Items Sprite Sheet_116: -928228336005835342
+      Pixel Art Survival Items Sprite Sheet_117: -127172860056415695
+      Pixel Art Survival Items Sprite Sheet_118: -2852586819260370146
+      Pixel Art Survival Items Sprite Sheet_119: 1047862645
+      Pixel Art Survival Items Sprite Sheet_12: -4890489021265524659
+      Pixel Art Survival Items Sprite Sheet_13: 7499877750253868580
+      Pixel Art Survival Items Sprite Sheet_14: 74010580320786605
+      Pixel Art Survival Items Sprite Sheet_15: -3909387612987121049
+      Pixel Art Survival Items Sprite Sheet_16: -8810829580517733421
+      Pixel Art Survival Items Sprite Sheet_17: 1395285384189558445
+      Pixel Art Survival Items Sprite Sheet_18: 7876287723688551314
+      Pixel Art Survival Items Sprite Sheet_19: -8777873305336525607
+      Pixel Art Survival Items Sprite Sheet_2: 8357237634171394311
+      Pixel Art Survival Items Sprite Sheet_20: 6789439340870218570
+      Pixel Art Survival Items Sprite Sheet_21: 8248955358197590576
+      Pixel Art Survival Items Sprite Sheet_22: -1607728524382875073
+      Pixel Art Survival Items Sprite Sheet_23: -8431808421791625268
+      Pixel Art Survival Items Sprite Sheet_24: 1615202160786084076
+      Pixel Art Survival Items Sprite Sheet_25: -6292516744241285064
+      Pixel Art Survival Items Sprite Sheet_26: -3993191849003589459
+      Pixel Art Survival Items Sprite Sheet_27: 7585228490602175339
+      Pixel Art Survival Items Sprite Sheet_28: -8261008125051412770
+      Pixel Art Survival Items Sprite Sheet_29: 5575352020042382059
+      Pixel Art Survival Items Sprite Sheet_3: -4686555116563225616
+      Pixel Art Survival Items Sprite Sheet_30: 1043241372141922428
+      Pixel Art Survival Items Sprite Sheet_31: -5886828253677322711
+      Pixel Art Survival Items Sprite Sheet_32: 1434999419611379232
+      Pixel Art Survival Items Sprite Sheet_33: -486419625932217287
+      Pixel Art Survival Items Sprite Sheet_34: -2191003295974435271
+      Pixel Art Survival Items Sprite Sheet_35: 3538857205468067916
+      Pixel Art Survival Items Sprite Sheet_36: -7270557712495818320
+      Pixel Art Survival Items Sprite Sheet_37: -4075202224010219267
+      Pixel Art Survival Items Sprite Sheet_38: -2202800609281543455
+      Pixel Art Survival Items Sprite Sheet_39: 5028782097766333076
+      Pixel Art Survival Items Sprite Sheet_4: 340260819849354060
+      Pixel Art Survival Items Sprite Sheet_40: 7573888895544548391
+      Pixel Art Survival Items Sprite Sheet_41: 3003492407284439866
+      Pixel Art Survival Items Sprite Sheet_42: 9030178811193589841
+      Pixel Art Survival Items Sprite Sheet_43: 435799830345462197
+      Pixel Art Survival Items Sprite Sheet_44: 4611222622983699522
+      Pixel Art Survival Items Sprite Sheet_45: 1053622500530226448
+      Pixel Art Survival Items Sprite Sheet_46: -1892767538403557309
+      Pixel Art Survival Items Sprite Sheet_47: -7840794559533960369
+      Pixel Art Survival Items Sprite Sheet_48: 7033899403419043162
+      Pixel Art Survival Items Sprite Sheet_49: -2610679125822518585
+      Pixel Art Survival Items Sprite Sheet_5: 7149890168076674089
+      Pixel Art Survival Items Sprite Sheet_50: 373403567739924917
+      Pixel Art Survival Items Sprite Sheet_51: 3819446587279401062
+      Pixel Art Survival Items Sprite Sheet_52: 4676357846211751721
+      Pixel Art Survival Items Sprite Sheet_53: 1096320190632387789
+      Pixel Art Survival Items Sprite Sheet_54: 5012629843116369296
+      Pixel Art Survival Items Sprite Sheet_55: -9105920926836604497
+      Pixel Art Survival Items Sprite Sheet_56: 5030497621434583482
+      Pixel Art Survival Items Sprite Sheet_57: 5749944999803862707
+      Pixel Art Survival Items Sprite Sheet_58: -6353686079169462840
+      Pixel Art Survival Items Sprite Sheet_59: 1957125728732221802
+      Pixel Art Survival Items Sprite Sheet_6: -490559968088233104
+      Pixel Art Survival Items Sprite Sheet_60: 4503165774330510734
+      Pixel Art Survival Items Sprite Sheet_61: -1470467816267639597
+      Pixel Art Survival Items Sprite Sheet_62: 3060555621135392618
+      Pixel Art Survival Items Sprite Sheet_63: 7563129595008652568
+      Pixel Art Survival Items Sprite Sheet_64: 2538334368865918041
+      Pixel Art Survival Items Sprite Sheet_65: -8768710291183690015
+      Pixel Art Survival Items Sprite Sheet_66: -4808661851584311971
+      Pixel Art Survival Items Sprite Sheet_67: 6414817077772595911
+      Pixel Art Survival Items Sprite Sheet_68: 485968656961575120
+      Pixel Art Survival Items Sprite Sheet_69: 8527685631746646043
+      Pixel Art Survival Items Sprite Sheet_7: 8431967964592499520
+      Pixel Art Survival Items Sprite Sheet_70: -1208810168664737027
+      Pixel Art Survival Items Sprite Sheet_71: -1613318541361872429
+      Pixel Art Survival Items Sprite Sheet_72: 8389400967320144459
+      Pixel Art Survival Items Sprite Sheet_73: 9090008548119913710
+      Pixel Art Survival Items Sprite Sheet_74: 1016432752203408859
+      Pixel Art Survival Items Sprite Sheet_75: -3084288951547488175
+      Pixel Art Survival Items Sprite Sheet_76: -6136518221846312119
+      Pixel Art Survival Items Sprite Sheet_77: -7591789594600610473
+      Pixel Art Survival Items Sprite Sheet_78: 5889711816554878457
+      Pixel Art Survival Items Sprite Sheet_79: 1883073677709350403
+      Pixel Art Survival Items Sprite Sheet_8: 2826915341404695450
+      Pixel Art Survival Items Sprite Sheet_80: 9070214533469878563
+      Pixel Art Survival Items Sprite Sheet_81: 725101005342068003
+      Pixel Art Survival Items Sprite Sheet_82: 2487376080458329080
+      Pixel Art Survival Items Sprite Sheet_83: -8504322300257807323
+      Pixel Art Survival Items Sprite Sheet_84: -4689178697428642878
+      Pixel Art Survival Items Sprite Sheet_85: -6868601988751191163
+      Pixel Art Survival Items Sprite Sheet_86: 5913093448474352900
+      Pixel Art Survival Items Sprite Sheet_87: -5504468542926584405
+      Pixel Art Survival Items Sprite Sheet_88: -4569268937962890185
+      Pixel Art Survival Items Sprite Sheet_89: -1851225378197087782
+      Pixel Art Survival Items Sprite Sheet_9: -7761037383086688462
+      Pixel Art Survival Items Sprite Sheet_90: -7838285469399450731
+      Pixel Art Survival Items Sprite Sheet_91: 7976988618351343761
+      Pixel Art Survival Items Sprite Sheet_92: -5426779608366165478
+      Pixel Art Survival Items Sprite Sheet_93: 1400340156197252549
+      Pixel Art Survival Items Sprite Sheet_94: 1064244448445507955
+      Pixel Art Survival Items Sprite Sheet_95: 3405961018870585275
+      Pixel Art Survival Items Sprite Sheet_96: 8551465835443954109
+      Pixel Art Survival Items Sprite Sheet_97: 7133889200835004559
+      Pixel Art Survival Items Sprite Sheet_98: 6383622369585280628
+      Pixel Art Survival Items Sprite Sheet_99: -142576376896345406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

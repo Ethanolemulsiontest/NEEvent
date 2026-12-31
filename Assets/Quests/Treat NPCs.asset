@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Treat NPCS
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 12
     description: Treat villagers
     type: 0
     requiredAmount: 2

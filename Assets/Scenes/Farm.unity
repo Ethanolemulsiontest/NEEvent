@@ -3900,8 +3900,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d2fdcf0c4d71bc45887be9b723e143f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransition
-  sceneName: 
-  spawnPointName: 
+  sceneName: Farmhouse inside
+  spawnPointName: Spawnpoint
 --- !u!61 &1253341679
 BoxCollider2D:
   m_ObjectHideFlags: 0

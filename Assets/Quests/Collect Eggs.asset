@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Collect Eggs
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 7
     description: Collect 4 Eggs
     type: 0
     requiredAmount: 4

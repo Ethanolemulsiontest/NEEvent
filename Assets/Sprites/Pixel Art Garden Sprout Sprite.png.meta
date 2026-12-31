@@ -1,0 +1,1263 @@
+fileFormatVersion: 2
+guid: 242c04943e303a34c91d7dea79e4e243
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7988389068387664339
+    second: Pixel Art Garden Sprout Sprite_0
+  - first:
+      213: 3847301927325357504
+    second: Pixel Art Garden Sprout Sprite_1
+  - first:
+      213: 990954535245166311
+    second: Pixel Art Garden Sprout Sprite_2
+  - first:
+      213: -5931325113568545851
+    second: Pixel Art Garden Sprout Sprite_3
+  - first:
+      213: 1517273997800730180
+    second: Pixel Art Garden Sprout Sprite_4
+  - first:
+      213: 8018828963514869161
+    second: Pixel Art Garden Sprout Sprite_5
+  - first:
+      213: 3087163329903727891
+    second: Pixel Art Garden Sprout Sprite_6
+  - first:
+      213: 3216269462905494153
+    second: Pixel Art Garden Sprout Sprite_7
+  - first:
+      213: 6073563891560064895
+    second: Pixel Art Garden Sprout Sprite_8
+  - first:
+      213: -1418220843234936651
+    second: Pixel Art Garden Sprout Sprite_9
+  - first:
+      213: 7888020770976459985
+    second: Pixel Art Garden Sprout Sprite_10
+  - first:
+      213: -7130356197240146101
+    second: Pixel Art Garden Sprout Sprite_11
+  - first:
+      213: 7179899255687506231
+    second: Pixel Art Garden Sprout Sprite_12
+  - first:
+      213: -6234936476135686161
+    second: Pixel Art Garden Sprout Sprite_13
+  - first:
+      213: 4875269219800398361
+    second: Pixel Art Garden Sprout Sprite_14
+  - first:
+      213: -3799950399630777991
+    second: Pixel Art Garden Sprout Sprite_15
+  - first:
+      213: -2863257334584373219
+    second: Pixel Art Garden Sprout Sprite_16
+  - first:
+      213: -8329266058312311730
+    second: Pixel Art Garden Sprout Sprite_17
+  - first:
+      213: 3005702909311262138
+    second: Pixel Art Garden Sprout Sprite_18
+  - first:
+      213: -6438674950920819901
+    second: Pixel Art Garden Sprout Sprite_19
+  - first:
+      213: 4562467871551748409
+    second: Pixel Art Garden Sprout Sprite_20
+  - first:
+      213: 6056648860084741069
+    second: Pixel Art Garden Sprout Sprite_21
+  - first:
+      213: -4774637879734344290
+    second: Pixel Art Garden Sprout Sprite_22
+  - first:
+      213: 5252938886264305896
+    second: Pixel Art Garden Sprout Sprite_23
+  - first:
+      213: 556737127383867722
+    second: Pixel Art Garden Sprout Sprite_24
+  - first:
+      213: 1175795787638303922
+    second: Pixel Art Garden Sprout Sprite_25
+  - first:
+      213: 1037809182506183944
+    second: Pixel Art Garden Sprout Sprite_26
+  - first:
+      213: -2061886334950658911
+    second: Pixel Art Garden Sprout Sprite_27
+  - first:
+      213: -543115561586163114
+    second: Pixel Art Garden Sprout Sprite_28
+  - first:
+      213: -8463034715473764915
+    second: Pixel Art Garden Sprout Sprite_29
+  - first:
+      213: -3403169082975921453
+    second: Pixel Art Garden Sprout Sprite_30
+  - first:
+      213: 785222935398650475
+    second: Pixel Art Garden Sprout Sprite_31
+  - first:
+      213: -1683519330655916371
+    second: Pixel Art Garden Sprout Sprite_32
+  - first:
+      213: -717845303115073480
+    second: Pixel Art Garden Sprout Sprite_33
+  - first:
+      213: -4008951489264668854
+    second: Pixel Art Garden Sprout Sprite_34
+  - first:
+      213: -3493864434073707669
+    second: Pixel Art Garden Sprout Sprite_35
+  - first:
+      213: 8099111024568209513
+    second: Pixel Art Garden Sprout Sprite_36
+  - first:
+      213: 6198255298426601261
+    second: Pixel Art Garden Sprout Sprite_37
+  - first:
+      213: -2978713226446643879
+    second: Pixel Art Garden Sprout Sprite_38
+  - first:
+      213: 7859753295963301009
+    second: Pixel Art Garden Sprout Sprite_39
+  - first:
+      213: 739091116539705247
+    second: Pixel Art Garden Sprout Sprite_40
+  - first:
+      213: 2430280187567009091
+    second: Pixel Art Garden Sprout Sprite_41
+  - first:
+      213: -8899852820721097918
+    second: Pixel Art Garden Sprout Sprite_42
+  - first:
+      213: 3444914176738611457
+    second: Pixel Art Garden Sprout Sprite_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 899
+        width: 367
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d14cdc88857cde60800000000000000
+      internalID: 7988389068387664339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1060
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c557e118bc546530800000000000000
+      internalID: 3847301927325357504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 966
+        width: 160
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6b9d546e390cd00800000000000000
+      internalID: 990954535245166311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 642
+        width: 447
+        height: 570
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3b4661c33bfada0800000000000000
+      internalID: -5931325113568545851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 988
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e69d189a07e0510800000000000000
+      internalID: 1517273997800730180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1012
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5eaece47a984f60800000000000000
+      internalID: 8018828963514869161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1026
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315168a21bec7da20800000000000000
+      internalID: 3087163329903727891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 972
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a1b66390c72ac20800000000000000
+      internalID: 3216269462905494153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1012
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77a3152e22a94450800000000000000
+      internalID: 6073563891560064895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 15
+        width: 1123
+        height: 938
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b83de938a7715ce0800000000000000
+      internalID: -1418220843234936651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 945
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc64f24911e77d60800000000000000
+      internalID: 7888020770976459985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 899
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47fe7d11d2eb0d90800000000000000
+      internalID: -7130356197240146101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 915
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7396852155024a360800000000000000
+      internalID: 7179899255687506231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 765
+        width: 21
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef7ece1f4e0979a0800000000000000
+      internalID: -6234936476135686161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 787
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a399e668f68a340800000000000000
+      internalID: 4875269219800398361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 628
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97167e99e3dd34bc0800000000000000
+      internalID: -3799950399630777991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 628
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d101197df9aa348d0800000000000000
+      internalID: -2863257334584373219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 583
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c939a76a0886c80800000000000000
+      internalID: -8329266058312311730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 564
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd1bd10fd666b920800000000000000
+      internalID: 3005702909311262138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 525
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ba826ee3b35a6a0800000000000000
+      internalID: -6438674950920819901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 511
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93979fe2b54215f30800000000000000
+      internalID: 4562467871551748409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 503
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc320aa7c0a8d0450800000000000000
+      internalID: 6056648860084741069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 491
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956f4f35241dbdb0800000000000000
+      internalID: -4774637879734344290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 377
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8be96f51036e840800000000000000
+      internalID: 5252938886264305896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 328
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41acf6b77de9b700800000000000000
+      internalID: 556737127383867722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bce49a0a04415010800000000000000
+      internalID: 1175795787638303922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 278
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d6be3f3f9076e00800000000000000
+      internalID: 1037809182506183944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 160
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aca80e7d45b263e0800000000000000
+      internalID: -2061886334950658911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 160
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6528ba736477678f0800000000000000
+      internalID: -543115561586163114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 97
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd136ee3c24d8a80800000000000000
+      internalID: -8463034715473764915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 130
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dad0a2ffb385c0d0800000000000000
+      internalID: -3403169082975921453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 95
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b621de5791ca5ea00800000000000000
+      internalID: 785222935398650475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 109
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae20c3a610f2a8e0800000000000000
+      internalID: -1683519330655916371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838b4280083b906f0800000000000000
+      internalID: -717845303115073480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 93
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f2b906cd75d58c0800000000000000
+      internalID: -4008951489264668854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 93
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b5aa9fecc438fc0800000000000000
+      internalID: -3493864434073707669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 79
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96096dfd092d56070800000000000000
+      internalID: 8099111024568209513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 63
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f76e9aa50a40650800000000000000
+      internalID: 6198255298426601261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 69
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dd3e93a1c79a6d0800000000000000
+      internalID: -2978713226446643879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_39
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 79
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194291cdaf3731d60800000000000000
+      internalID: 7859753295963301009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_40
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97fef16477c14a00800000000000000
+      internalID: 739091116539705247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_41
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 67
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34de99454f61ab120800000000000000
+      internalID: 2430280187567009091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_42
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 49
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24329a3530f5d7480800000000000000
+      internalID: -8899852820721097918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Garden Sprout Sprite_43
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 41
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101563a113bcecf20800000000000000
+      internalID: 3444914176738611457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Garden Sprout Sprite_0: 7988389068387664339
+      Pixel Art Garden Sprout Sprite_1: 3847301927325357504
+      Pixel Art Garden Sprout Sprite_10: 7888020770976459985
+      Pixel Art Garden Sprout Sprite_11: -7130356197240146101
+      Pixel Art Garden Sprout Sprite_12: 7179899255687506231
+      Pixel Art Garden Sprout Sprite_13: -6234936476135686161
+      Pixel Art Garden Sprout Sprite_14: 4875269219800398361
+      Pixel Art Garden Sprout Sprite_15: -3799950399630777991
+      Pixel Art Garden Sprout Sprite_16: -2863257334584373219
+      Pixel Art Garden Sprout Sprite_17: -8329266058312311730
+      Pixel Art Garden Sprout Sprite_18: 3005702909311262138
+      Pixel Art Garden Sprout Sprite_19: -6438674950920819901
+      Pixel Art Garden Sprout Sprite_2: 990954535245166311
+      Pixel Art Garden Sprout Sprite_20: 4562467871551748409
+      Pixel Art Garden Sprout Sprite_21: 6056648860084741069
+      Pixel Art Garden Sprout Sprite_22: -4774637879734344290
+      Pixel Art Garden Sprout Sprite_23: 5252938886264305896
+      Pixel Art Garden Sprout Sprite_24: 556737127383867722
+      Pixel Art Garden Sprout Sprite_25: 1175795787638303922
+      Pixel Art Garden Sprout Sprite_26: 1037809182506183944
+      Pixel Art Garden Sprout Sprite_27: -2061886334950658911
+      Pixel Art Garden Sprout Sprite_28: -543115561586163114
+      Pixel Art Garden Sprout Sprite_29: -8463034715473764915
+      Pixel Art Garden Sprout Sprite_3: -5931325113568545851
+      Pixel Art Garden Sprout Sprite_30: -3403169082975921453
+      Pixel Art Garden Sprout Sprite_31: 785222935398650475
+      Pixel Art Garden Sprout Sprite_32: -1683519330655916371
+      Pixel Art Garden Sprout Sprite_33: -717845303115073480
+      Pixel Art Garden Sprout Sprite_34: -4008951489264668854
+      Pixel Art Garden Sprout Sprite_35: -3493864434073707669
+      Pixel Art Garden Sprout Sprite_36: 8099111024568209513
+      Pixel Art Garden Sprout Sprite_37: 6198255298426601261
+      Pixel Art Garden Sprout Sprite_38: -2978713226446643879
+      Pixel Art Garden Sprout Sprite_39: 7859753295963301009
+      Pixel Art Garden Sprout Sprite_4: 1517273997800730180
+      Pixel Art Garden Sprout Sprite_40: 739091116539705247
+      Pixel Art Garden Sprout Sprite_41: 2430280187567009091
+      Pixel Art Garden Sprout Sprite_42: -8899852820721097918
+      Pixel Art Garden Sprout Sprite_43: 3444914176738611457
+      Pixel Art Garden Sprout Sprite_5: 8018828963514869161
+      Pixel Art Garden Sprout Sprite_6: 3087163329903727891
+      Pixel Art Garden Sprout Sprite_7: 3216269462905494153
+      Pixel Art Garden Sprout Sprite_8: 6073563891560064895
+      Pixel Art Garden Sprout Sprite_9: -1418220843234936651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

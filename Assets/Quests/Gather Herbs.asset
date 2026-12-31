@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: 
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 15
     description: Gather Herbs
     type: 0
     requiredAmount: 3

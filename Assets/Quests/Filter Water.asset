@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Filter Water
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 13
     description: FIlter Water
     type: 0
     requiredAmount: 1

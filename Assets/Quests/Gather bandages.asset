@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Gather Bandages
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 14
     description: Gather bandages
     type: 0
     requiredAmount: 3

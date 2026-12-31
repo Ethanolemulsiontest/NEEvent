@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Make Food
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 9
     description: Go to the kitchen and make and food
     type: 0
     requiredAmount: 1

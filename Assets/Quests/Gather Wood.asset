@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Gather Wood
   description: 
   objectives:
-  - objectiveID: 
+  - objectiveID: 10
     description: Gather Wood
     type: 0
     requiredAmount: 3
